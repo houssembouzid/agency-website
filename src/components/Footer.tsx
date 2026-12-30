@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "./Logo";
-import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER, productSlugs, products, serviceSlugs } from "@/lib/site";
+import { CONTACT_FORM_ON, PHONE_DISPLAY, WHATSAPP_NUMBER, productSlugs, products, serviceSlugs } from "@/lib/site";
 
 export function Footer() {
   const t = useTranslations("footer");
@@ -50,11 +50,13 @@ export function Footer() {
         ))}
         <div className="text-sm text-white/70">
           <h2 className="mb-4 text-sm font-medium text-white">{t("contact")}</h2>
-          <p>
-            <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-white" dir="ltr">
-              {CONTACT_EMAIL}
-            </a>
-          </p>
+          {CONTACT_FORM_ON && (
+            <p>
+              <Link href="/contact" className="hover:text-white">
+                {t("write")}
+              </Link>
+            </p>
+          )}
           {WHATSAPP_NUMBER && (
             <p className="mt-2.5">
               <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" className="hover:text-white">

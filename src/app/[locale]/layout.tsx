@@ -9,7 +9,7 @@ import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { JsonLd } from "@/components/JsonLd";
 import { buildMetadata } from "@/lib/seo";
-import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "../globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
@@ -59,7 +59,6 @@ export default async function LocaleLayout({ children, params }: { children: Rea
                 logo: `${SITE_URL}/logo.png`,
                 image: `${SITE_URL}/opengraph-image`,
                 description: t("description"),
-                email: CONTACT_EMAIL,
                 address: { "@type": "PostalAddress", addressCountry: "TN" },
                 areaServed: ["Tunisia", "Worldwide"],
                 knowsLanguage: ["fr", "en", "ar"],

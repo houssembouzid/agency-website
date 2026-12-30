@@ -22,7 +22,7 @@
     },
     "contact": {
       "title": "Contact et devis gratuit",
-      "description": "Parlez-nous de votre projet ou réservez une consultation gratuite de 30 minutes avec Emberhive Studio."
+      "description": "Parlez de votre projet avec Emberhive Studio : site web, application sur mesure ou logiciel de gestion, en Tunisie et à distance."
     },
     "custom": {
       "title": "Développement de logiciel sur mesure en Tunisie",
@@ -752,7 +752,7 @@
   },
   "contact": {
     "title": "Parlons de votre projet",
-    "subtitle": "Envoyez-nous un message ou réservez une consultation gratuite. Réponse sous un jour ouvré.",
+    "subtitle": "Envoyez-nous un message pour un devis ou une consultation gratuite. Réponse sous un jour ouvré.",
     "name": "Votre nom",
     "email": "E-mail",
     "company": "Entreprise (facultatif)",
@@ -761,20 +761,25 @@
     "send": "Envoyer le message",
     "sending": "Envoi…",
     "success": "Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.",
-    "error": "Une erreur est survenue. Réessayez ou écrivez-nous directement par e-mail.",
+    "error": "Une erreur est survenue. Réessayez dans quelques minutes.",
     "invalid": "Veuillez vérifier les champs signalés.",
     "bookTitle": "Vous préférez un appel ?",
     "bookText": "Choisissez un créneau pour une consultation gratuite de 30 minutes.",
     "book": "Réserver un créneau",
     "other": "Autre",
-    "custom": "Logiciel sur mesure"
+    "custom": "Logiciel sur mesure",
+    "callText": "Indiquez votre numéro et vos disponibilités dans le message : nous vous appelons. La consultation de 30 minutes est gratuite.",
+    "offSubtitle": "Le formulaire de contact n'est pas encore ouvert.",
+    "offTitle": "Les demandes en ligne ouvrent bientôt",
+    "offText": "Nous mettons en place notre messagerie. En attendant, découvrez nos logiciels et nos services."
   },
   "footer": {
     "tagline": "Studio web et produit. Tunisie et international.",
     "rights": "Tous droits réservés.",
     "contact": "Contact",
     "location": "Tunisie · Partout dans le monde",
-    "company": "Studio"
+    "company": "Studio",
+    "write": "Écrivez-nous"
   },
   "notFound": {
     "title": "Page introuvable",

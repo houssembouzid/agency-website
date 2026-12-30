@@ -2,9 +2,10 @@ export const SITE_NAME = "Emberhive Studio";
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://emberhive.studio"
 ).replace(/\/$/, "");
-export const BOOKING_URL =
-  process.env.NEXT_PUBLIC_BOOKING_URL ?? "https://cal.com/emberhive-studio";
-export const CONTACT_EMAIL = "hello@emberhive.studio";
+/** Contact form and the project boxes that feed it. Off until NEXT_PUBLIC_CONTACT_FORM is "on". */
+export const CONTACT_FORM_ON = process.env.NEXT_PUBLIC_CONTACT_FORM === "on";
+/** Online calendar. While unset, booking buttons lead to the contact page instead. */
+export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL ?? "";
 
 export const serviceSlugs = [
   "web-development",

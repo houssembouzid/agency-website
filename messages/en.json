@@ -22,7 +22,7 @@
     },
     "contact": {
       "title": "Contact and free quote",
-      "description": "Tell us about your project or book a free 30-minute consultation with Emberhive Studio."
+      "description": "Talk about your project with Emberhive Studio: website, custom application or business software, in Tunisia and remotely."
     },
     "custom": {
       "title": "Custom software development in Tunisia",
@@ -752,7 +752,7 @@
   },
   "contact": {
     "title": "Let's talk about your project",
-    "subtitle": "Send us a message or book a free consultation. We reply within one business day.",
+    "subtitle": "Send us a message for a quote or a free consultation. We reply within one business day.",
     "name": "Your name",
     "email": "Email",
     "company": "Company (optional)",
@@ -761,20 +761,25 @@
     "send": "Send message",
     "sending": "Sending…",
     "success": "Thank you! Your message has been sent. We will reply shortly.",
-    "error": "Something went wrong. Please try again or email us directly.",
+    "error": "Something went wrong. Please try again in a few minutes.",
     "invalid": "Please check the highlighted fields.",
     "bookTitle": "Prefer a call?",
     "bookText": "Pick a time for a free 30-minute consultation.",
     "book": "Book a time",
     "other": "Something else",
-    "custom": "Custom software"
+    "custom": "Custom software",
+    "callText": "Add your number and the times that suit you to the message, and we will call you. The 30-minute consultation is free.",
+    "offSubtitle": "The contact form is not open yet.",
+    "offTitle": "Online requests open soon",
+    "offText": "We are setting up our messaging. In the meantime, take a look at our software and services."
   },
   "footer": {
     "tagline": "Web & product studio. Tunisia and worldwide.",
     "rights": "All rights reserved.",
     "contact": "Contact",
     "location": "Tunisia · Working worldwide",
-    "company": "Studio"
+    "company": "Studio",
+    "write": "Write to us"
   },
   "notFound": {
     "title": "Page not found",

@@ -8,7 +8,7 @@ import { Method } from "@/components/Method";
 import { SectionHeading } from "@/components/SectionHeading";
 import { SolutionBuilder } from "@/components/SolutionBuilder";
 import { ORGANIZATION, buildMetadata, type Qa } from "@/lib/seo";
-import { SITE_URL } from "@/lib/site";
+import { CONTACT_FORM_ON, SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ locale: string }> };
 type Item = { title: string; text: string };
@@ -63,10 +63,14 @@ export default async function CustomDevelopmentPage({ params }: Props) {
         <p className="max-w-3xl text-xl leading-9">{t("intro")}</p>
       </section>
 
-      <section id="build" className="mx-auto max-w-page px-5 py-20">
-        <SectionHeading title={t("builder.title")} intro={t("builder.intro")} />
-        <SolutionBuilder />
-      </section>
+      {CONTACT_FORM_ON ? (
+        <section id="build" className="mx-auto max-w-page px-5 py-20">
+          <SectionHeading title={t("builder.title")} intro={t("builder.intro")} />
+          <SolutionBuilder />
+        </section>
+      ) : (
+        <div className="h-20" />
+      )}
 
       <section className="mx-auto max-w-page px-5 pb-20">
         <SectionHeading title={t("buildTitle")} />

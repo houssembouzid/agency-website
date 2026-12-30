@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { locales } from "@/i18n/routing";
 import { getPosts } from "@/lib/blog";
 import type { Qa } from "@/lib/seo";
-import { CONTACT_EMAIL, SITE_NAME, SITE_URL, productSlugs, products, serviceSlugs } from "@/lib/site";
+import { CONTACT_FORM_ON, SITE_NAME, SITE_URL, productSlugs, products, serviceSlugs } from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -13,7 +13,7 @@ export async function GET() {
   const out: string[] = [
     `# ${SITE_NAME}`,
     `> ${t("meta.home.description")}`,
-    `Based in Tunisia, working remotely worldwide. Languages: French, English, Arabic. Contact: ${CONTACT_EMAIL}. Pages exist in three languages: replace /en/ with /fr/ or /ar/ in any link.`,
+    `Based in Tunisia, working remotely worldwide. Languages: French, English, Arabic.${CONTACT_FORM_ON ? ` Contact form: ${SITE_URL}/en/contact.` : ""} Pages exist in three languages: replace /en/ with /fr/ or /ar/ in any link.`,
     "## Software products",
   ];
   for (const slug of productSlugs) {

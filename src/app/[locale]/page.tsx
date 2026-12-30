@@ -12,7 +12,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceList } from "@/components/ServiceList";
 import { Wireframe } from "@/components/Wireframe";
 import { ORGANIZATION, buildMetadata } from "@/lib/seo";
-import { CONTENT_UPDATED, SITE_URL, productSlugs, products, type ProductSlug } from "@/lib/site";
+import { CONTACT_FORM_ON, CONTENT_UPDATED, SITE_URL, productSlugs, products, type ProductSlug } from "@/lib/site";
 
 type Props = { params: Promise<{ locale: string }> };
 type Item = { title: string; text: string };
@@ -154,9 +154,11 @@ export default async function HomePage({ params }: Props) {
             <div>
               <h2 className="heading text-3xl md:text-[2.75rem]">{b("title")}</h2>
               <p className="mt-4 text-lg text-sky">{b("text")}</p>
-              <div className="mt-10">
-                <BriefBox />
-              </div>
+              {CONTACT_FORM_ON && (
+                <div className="mt-10">
+                  <BriefBox />
+                </div>
+              )}
             </div>
             <Wireframe name="project" tone="navy" className="mx-auto hidden h-80 w-full lg:block" />
           </div>
