@@ -5,7 +5,6 @@ import { SITE_NAME, SITE_URL } from "./site";
 const ogLocale: Record<string, string> = {
   fr: "fr_TN",
   en: "en_US",
-  ar: "ar_TN",
 };
 
 /** Builds per-page metadata with canonical + hreflang alternates. */

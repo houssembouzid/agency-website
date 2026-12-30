@@ -99,10 +99,7 @@ export default async function ServicePage({ params }: Props) {
           </ul>
         </div>
         <Link href="/services" className="mt-10 inline-block text-sm font-semibold text-accent-deep hover:underline">
-          <span aria-hidden="true" className="inline-block rtl:rotate-180">
-            ←
-          </span>{" "}
-          {nav("services")}
+          <span aria-hidden="true">←</span> {nav("services")}
         </Link>
       </section>
       <FAQ title={t("faqTitle")} items={t.raw(`items.${slug}.faq`) as Qa[]} />

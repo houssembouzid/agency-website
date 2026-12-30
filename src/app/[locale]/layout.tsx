@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cairo, Geist } from "next/font/google";
+import { Geist } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -13,7 +13,6 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "../globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
-const cairo = Cairo({ subsets: ["arabic", "latin"], variable: "--font-cairo", display: "swap" });
 
 export const viewport: Viewport = { themeColor: "#ffffff" };
 
@@ -40,12 +39,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const t = await getTranslations({ locale, namespace: "meta.home" });
 
   return (
-    <html
-      lang={locale}
-      dir={locale === "ar" ? "rtl" : "ltr"}
-      className={`${geist.variable} ${cairo.variable}`}
-      data-scroll-behavior="smooth"
-    >
+    <html lang={locale} className={geist.variable} data-scroll-behavior="smooth">
       <body className="min-h-screen antialiased">
         <JsonLd
           data={{

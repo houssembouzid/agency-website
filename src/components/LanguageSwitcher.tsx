@@ -7,12 +7,10 @@ import { locales } from "@/i18n/routing";
 const labels: Record<string, string> = {
   fr: "FR",
   en: "EN",
-  ar: "عربي",
 };
 const names: Record<string, string> = {
   fr: "Français",
   en: "English",
-  ar: "العربية",
 };
 
 export function LanguageSwitcher() {

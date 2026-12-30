@@ -92,10 +92,7 @@ export default async function PostPage({ params }: Props) {
             <MDXRemote source={post.content} />
           </div>
           <Link href="/blog" className="mt-10 inline-block text-sm font-semibold text-accent-deep hover:underline">
-            <span aria-hidden="true" className="inline-block rtl:rotate-180">
-              ←
-            </span>{" "}
-            {t("back")}
+            <span aria-hidden="true">←</span> {t("back")}
           </Link>
         </div>
       </article>

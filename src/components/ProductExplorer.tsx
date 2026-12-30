@@ -11,8 +11,7 @@ export function ProductExplorer({ label, items }: { label: string; items: Item[]
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
 
   function onKeyDown(e: KeyboardEvent) {
-    const side = document.documentElement.dir === "rtl" ? -1 : 1;
-    const step = { ArrowDown: 1, ArrowUp: -1, ArrowRight: side, ArrowLeft: -side }[e.key];
+    const step = { ArrowDown: 1, ArrowUp: -1, ArrowRight: 1, ArrowLeft: -1 }[e.key];
     if (!step) return;
     e.preventDefault();
     const next = (active + step + items.length) % items.length;

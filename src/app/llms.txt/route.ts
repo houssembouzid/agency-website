@@ -13,7 +13,7 @@ export async function GET() {
   const out: string[] = [
     `# ${SITE_NAME}`,
     `> ${t("meta.home.description")}`,
-    `Based in Tunisia, working remotely worldwide. Languages: French, English, Arabic.${CONTACT_FORM_ON ? ` Contact form: ${SITE_URL}/en/contact.` : ""} Pages exist in three languages: replace /en/ with /fr/ or /ar/ in any link.`,
+    `Based in Tunisia, working remotely worldwide. Languages: French, English, Arabic.${CONTACT_FORM_ON ? ` Contact form: ${SITE_URL}/en/contact.` : ""} Pages exist in English and French: replace /en/ with /fr/ in any link.`,
     "## Software products",
   ];
   for (const slug of productSlugs) {
