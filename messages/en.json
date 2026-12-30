@@ -1,0 +1,1059 @@
+{
+  "meta": {
+    "home": {
+      "title": "Web agency and custom software in Tunisia | Emberhive Studio",
+      "description": "Emberhive Studio builds websites, custom applications and business software for companies in Tunisia and worldwide. Request a free quote."
+    },
+    "services": {
+      "title": "Web and software services in Tunisia",
+      "description": "Web development, digital products, launches, consulting and freelance developers: Emberhive Studio's services, in Tunisia and remotely."
+    },
+    "products": {
+      "title": "Business software in Tunisia: POS, payroll and more",
+      "description": "Point of sale, payroll, medical practice, gym and hardware store software. Built in Tunisia by Emberhive Studio."
+    },
+    "about": {
+      "title": "About Emberhive Studio, a web studio in Tunisia",
+      "description": "Meet Emberhive Studio: a small senior team building web products for clients in Tunisia and around the world."
+    },
+    "blog": {
+      "title": "Blog: web, software and product launches",
+      "description": "Practical articles on web development, product building and launching from the Emberhive Studio team."
+    },
+    "contact": {
+      "title": "Contact and free quote",
+      "description": "Tell us about your project or book a free 30-minute consultation with Emberhive Studio."
+    },
+    "custom": {
+      "title": "Custom software development in Tunisia",
+      "description": "Have your business application, web platform or Odoo module built. Describe what you need in 4 steps and get a free quote."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "products": "Products",
+    "custom": "Custom",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cta": "Free consultation",
+    "menu": "Menu",
+    "language": "Language",
+    "breadcrumb": "Breadcrumb",
+    "seeAlso": "See also",
+    "aboutLink": "Meet the studio"
+  },
+  "hero": {
+    "title": "Websites and business software, built in Tunisia",
+    "subtitle": "Emberhive Studio builds websites, custom applications and six ready-to-use products: point of sale, hardware store, medical practice, gym and payroll. For clients in Tunisia and abroad.",
+    "cta1": "Request a free quote",
+    "brief": {
+      "label": "Describe your project",
+      "placeholder": "Describe your project: an online store, a booking app, a product to launch…",
+      "services": "What you need"
+    },
+    "cta2": "See our software",
+    "pick": "Choose a product to show",
+    "demoNote": "Demo data, in the real software."
+  },
+  "services": {
+    "title": "What we do",
+    "subtitle": "From first idea to first customers — one team, end to end.",
+    "learnMore": "Learn more",
+    "items": {
+      "web-development": {
+        "title": "Web Development",
+        "short": "Fast, SEO-ready websites and web apps built with Next.js and TypeScript.",
+        "description": "We build high-performance websites, web apps and e-commerce stores that rank on Google and convert visitors into customers.",
+        "points": [
+          "Next.js, React & TypeScript",
+          "Technical SEO and Core Web Vitals",
+          "Multilingual sites (FR / EN / AR) with RTL support",
+          "CMS, e-commerce and payment integrations"
+        ],
+        "metaTitle": "Website development in Tunisia",
+        "metaDescription": "Websites, online stores and web applications built in Tunisia. Fast, search-friendly sites in French, English and Arabic. Free quote.",
+        "faq": [
+          {
+            "q": "How long does it take to build a website?",
+            "a": "A business website usually takes 2 to 4 weeks. An online store or application depends on scope: we give a timeline after a short discovery."
+          },
+          {
+            "q": "Can the site be multilingual?",
+            "a": "Yes. We deliver sites in French, English and Arabic, with right-to-left layout."
+          },
+          {
+            "q": "Is SEO included?",
+            "a": "Technical SEO is included: speed, structure, structured data and sitemap. Rankings also depend on content and competition."
+          }
+        ]
+      },
+      "product-development": {
+        "title": "Product Development",
+        "short": "From idea to a working MVP, then a product that scales.",
+        "description": "We turn your idea into a real product: discovery, UX design, engineering and iteration based on real user feedback.",
+        "points": [
+          "Product discovery and scoping",
+          "UX/UI design and prototyping",
+          "MVP in weeks, not months",
+          "Scalable architecture and cloud setup"
+        ],
+        "metaTitle": "Digital product and MVP development",
+        "metaDescription": "From idea to MVP to full product: scoping, UX/UI design, development and iteration. Emberhive Studio, a team of developers in Tunisia.",
+        "faq": [
+          {
+            "q": "What is an MVP?",
+            "a": "It is a first version limited to the essentials. It lets you test your idea with real users before investing more."
+          },
+          {
+            "q": "How long does an MVP take?",
+            "a": "Usually 6 to 10 weeks depending on scope, with a demo every week."
+          },
+          {
+            "q": "Do I need a specification?",
+            "a": "No. A simple description of your idea is enough to start: we write the scope with you."
+          }
+        ]
+      },
+      "product-launch": {
+        "title": "Product Launch",
+        "short": "Go to market with a clear plan, a strong page and measurable results.",
+        "description": "A great product still needs a great launch. We prepare your positioning, landing pages, analytics and launch plan so day one counts.",
+        "points": [
+          "Positioning and messaging",
+          "Launch landing pages and waitlists",
+          "Analytics and conversion tracking",
+          "Post-launch iteration"
+        ],
+        "metaTitle": "Digital product launch: plan and landing page",
+        "metaDescription": "Prepare your product launch: positioning, landing page, waitlist, conversion tracking and improvements after go-live.",
+        "faq": [
+          {
+            "q": "When should launch preparation start?",
+            "a": "Before development ends. Positioning and the launch page can move forward in parallel."
+          },
+          {
+            "q": "Do you launch products you did not build?",
+            "a": "Yes. We can work on an existing product, with your team."
+          },
+          {
+            "q": "How do you measure results?",
+            "a": "We track visits, sign-ups and sales from day one, then fix what gets in the way."
+          }
+        ]
+      },
+      "consulting": {
+        "title": "Consulting",
+        "short": "Senior technical and product advice, when you need it.",
+        "description": "Architecture reviews, technology choices, SEO audits and product strategy sessions — practical advice you can act on immediately.",
+        "points": [
+          "Technical and architecture audits",
+          "SEO and performance audits",
+          "Product and roadmap strategy",
+          "Team coaching and code reviews"
+        ],
+        "metaTitle": "Technical consulting, SEO and web audits",
+        "metaDescription": "Technical audits, SEO audits, technology choices and product strategy: practical advice for your website or software, in Tunisia or remotely.",
+        "faq": [
+          {
+            "q": "What does an audit include?",
+            "a": "A review of the current state, a list of issues ranked by importance and concrete actions to take."
+          },
+          {
+            "q": "Can you audit a site built by another agency?",
+            "a": "Yes. We only need read access to the code or the site."
+          },
+          {
+            "q": "Do you work remotely?",
+            "a": "Yes, in Tunisia and abroad, in French, English or Arabic."
+          }
+        ]
+      },
+      "freelance": {
+        "title": "Freelance & Dedicated Developers",
+        "short": "Extend your team with experienced developers, on demand.",
+        "description": "Need extra hands? Work with our developers on a project, part-time or long-term basis, integrated into your workflow.",
+        "points": [
+          "Flexible engagement models",
+          "Senior full-stack developers",
+          "Works in your tools and timezone",
+          "Clear communication and weekly demos"
+        ],
+        "metaTitle": "Freelance developers in Tunisia",
+        "metaDescription": "Extend your team with full-stack developers in Tunisia: React, Next.js, Node.js, Odoo. Per project, part-time or long-term.",
+        "faq": [
+          {
+            "q": "How long can we work together?",
+            "a": "Per project, part-time or over several months. The arrangement adapts to your workload."
+          },
+          {
+            "q": "Which technologies do you use?",
+            "a": "React, Next.js, TypeScript, Node.js, Python, Java and Odoo."
+          },
+          {
+            "q": "Do we own the code?",
+            "a": "Code ownership and licence terms are written in the contract before we start."
+          }
+        ]
+      }
+    },
+    "faqTitle": "Questions about this service"
+  },
+  "process": {
+    "title": "How we work",
+    "steps": [
+      {
+        "title": "Discover",
+        "text": "We learn your business, users and goals, then define a clear scope."
+      },
+      {
+        "title": "Design",
+        "text": "Wireframes and UI that you validate before any code is written."
+      },
+      {
+        "title": "Build",
+        "text": "Weekly demos, clean TypeScript code and fast, accessible pages."
+      },
+      {
+        "title": "Launch & grow",
+        "text": "We ship, measure and keep improving with you."
+      }
+    ]
+  },
+  "products": {
+    "title": "Our products",
+    "subtitle": "Ready-to-use management software for shops, medical practices, gyms and HR teams.",
+    "features": "What it does",
+    "limits": "Good to know before buying",
+    "screenshots": "Screenshots",
+    "screenshotsNote": "Screenshots taken with demo data. The interface shown is in French.",
+    "demo": "Request a demo",
+    "demoText": "See {name} working on your own case. Price on request.",
+    "back": "All products",
+    "mock": {
+      "title": "Payslip",
+      "gross": "Gross salary",
+      "contributions": "Employee contributions",
+      "social": "Net social amount",
+      "tax": "Income tax withheld",
+      "net": "Net paid",
+      "note": "Illustration with sample amounts."
+    },
+    "items": {
+      "caissa": {
+        "name": "Caissa",
+        "category": "Point of sale · Tunisia",
+        "summary": "The till for Tunisian shops: stamp duty, VAT and a customer credit book.",
+        "description": "Caissa is a point of sale built on Odoo and adapted to shops in Tunisia. It prints receipts with your tax ID, VAT per rate and stamp duty, and replaces the paper credit book.",
+        "groups": [
+          {
+            "title": "A till for Tunisia",
+            "points": [
+              "Stamp duty applied from your own scales",
+              "Receipt with VAT broken down per rate and tax ID",
+              "Cash rounding to 50 or 100 millimes"
+            ]
+          },
+          {
+            "title": "Customer credit",
+            "points": [
+              "Global or per-customer limit, with a warning or a refusal",
+              "Customer blocking and partial repayments by any payment method",
+              "Previous and new balance on the receipt, debtor list and printable statement",
+              "Works offline with the last known balance"
+            ]
+          },
+          {
+            "title": "Under your brand",
+            "points": [
+              "Your name, logo and color on the till, receipts and customer display",
+              "Same identity on the login screen and emails"
+            ]
+          }
+        ],
+        "limits": [
+          "Caissa is not a certified cash register.",
+          "Have your accountant validate the default amounts."
+        ],
+        "shots": {
+          "sale": "Sale in progress at the till: basket, total in dinars and items",
+          "credit-limit": "Payment screen warning that a customer credit limit is exceeded",
+          "customers": "Customer list with credit balances and blocked customers",
+          "receipt": "Till receipt with stamp duty and VAT breakdown"
+        },
+        "metaTitle": "Point of sale software in Tunisia with customer credit",
+        "metaDescription": "Point of sale software for shops in Tunisia: stamp duty, VAT per rate, tax ID and a customer credit book. Request a demo of Caissa.",
+        "headline": "Caissa, point of sale software for shops in Tunisia",
+        "audience": "Retail shops, grocery stores and boutiques",
+        "country": "Tunisia",
+        "languages": "French and Arabic",
+        "platform": "Web browser, on Odoo 20",
+        "faq": [
+          {
+            "q": "Which point of sale software should I choose in Tunisia?",
+            "a": "It should handle stamp duty, VAT per rate, tax ID and rounding in millimes. Caissa covers these and adds a customer credit book."
+          },
+          {
+            "q": "Does the till work without internet?",
+            "a": "Yes. Sales continue during an outage, using the last known credit balance. They are sent once the connection returns."
+          },
+          {
+            "q": "How does it replace a paper credit book?",
+            "a": "Each customer has a balance and a limit. The till warns or refuses above it, takes partial payments and prints the old and new balance on the receipt."
+          },
+          {
+            "q": "Is Caissa a certified cash register?",
+            "a": "No. It is point of sale software, not a certified cash register. Check your obligations with your accountant."
+          }
+        ]
+      },
+      "paieo": {
+        "name": "Paieo",
+        "category": "Payroll software · France",
+        "summary": "French private-sector payroll inside Odoo: 2027 payslips, contributions and end of contract.",
+        "description": "Paieo runs payroll for French private employers under the general scheme, directly in Odoo. Legal parameters are dated and editable, so you can follow rate changes.",
+        "groups": [
+          {
+            "title": "Payslips",
+            "points": [
+              "2027 payslips with the net social amount",
+              "Urssaf, Agirc-Arrco and the general contribution reduction",
+              "Overtime and income tax withholding"
+            ]
+          },
+          {
+            "title": "Employment events",
+            "points": [
+              "Sick leave and paid leave",
+              "Final settlement and work certificate"
+            ]
+          },
+          {
+            "title": "Month end",
+            "points": [
+              "Payroll book and charges statement",
+              "SEPA transfer file (the app sends no payment)",
+              "Accounting entries"
+            ]
+          }
+        ],
+        "limits": [
+          "Paieo does not produce the DSN, the monthly French social filing and event reports: use another tool to submit it.",
+          "Not covered: public sector, construction (BTP) funds, agricultural scheme (MSA), entertainment freelancers, sales representatives, journalists and corporate officers.",
+          "Have a payroll manager or accountant validate the rates."
+        ],
+        "shots": {},
+        "metaTitle": "French payroll software for Odoo",
+        "metaDescription": "Paieo runs French private-sector payroll in Odoo: 2027 payslips, net social amount, Urssaf, Agirc-Arrco and income tax withholding.",
+        "headline": "Paieo, French payroll software for Odoo",
+        "audience": "French private employers under the general scheme",
+        "country": "France",
+        "languages": "French",
+        "platform": "Web browser, on Odoo 18, 19 or 20",
+        "faq": [
+          {
+            "q": "Can Odoo run French payroll?",
+            "a": "Yes, with a dedicated module. Paieo adds payslips, contributions, income tax withholding and accounting entries for the French private sector."
+          },
+          {
+            "q": "Does Paieo submit the DSN?",
+            "a": "No. The DSN must be submitted with another tool. Paieo produces the payroll book and the charges statement."
+          },
+          {
+            "q": "What happens when rates change?",
+            "a": "Legal parameters are dated and editable. You add the new values with their effective date, without touching the code."
+          },
+          {
+            "q": "Which employers are not covered?",
+            "a": "The public sector, construction, the agricultural scheme (MSA), entertainment freelancers, sales representatives, journalists and corporate officers."
+          }
+        ]
+      },
+      "paietn": {
+        "name": "PaieTN",
+        "category": "Payroll, HR and e-invoicing · Tunisia",
+        "summary": "Tunisian payroll, HR and TEIF electronic invoicing in one application.",
+        "description": "PaieTN handles payroll and HR for Tunisian companies, plus electronic invoicing, on Odoo. Rate sets for 2025, 2026 and 2027 are included and remain editable.",
+        "groups": [
+          {
+            "title": "Payroll calculation",
+            "points": [
+              "CNSS (including the job-loss fund), complementary pension and work accident",
+              "Income tax (IRPP), CSS, family and professional-expense deductions, TFP and FOPROLOS",
+              "Overtime, bonuses, 13th month, in-kind benefits and unpaid leave",
+              "Advances, loans, salary grids and end-of-service gratuity"
+            ]
+          },
+          {
+            "title": "Human resources",
+            "points": [
+              "Employee files, showing missing or soon-to-expire documents",
+              "Time off, appraisals, training and discipline",
+              "Medical visits and work accidents, with the reporting deadline",
+              "End of fixed-term contracts and probation, PDF certificates"
+            ]
+          },
+          {
+            "title": "Returns and exports",
+            "points": [
+              "CNSS, monthly tax and employer return exports (annex I)",
+              "Bank transfer file with account number (RIB) check",
+              "PDF payslip, withholding certificate, payroll book and accounting entry"
+            ]
+          },
+          {
+            "title": "Electronic invoicing",
+            "points": [
+              "TEIF XML with XAdES signature (.p12 file or external token)",
+              "Status tracking: signed, sent, accepted, rejected",
+              "TTN reference and QR code on the invoice, plus a simulator"
+            ]
+          }
+        ],
+        "limits": [
+          "The electronic invoice format has not yet been validated by TTN: test it before any real use.",
+          "Exchange with TTN (El Fatoora) is manual, through their portal.",
+          "Check the rate sets with your accountant."
+        ],
+        "shots": {
+          "payslip": "Tunisian payslip entry with overtime and a salary advance",
+          "rates": "Income tax scale from the 2027 finance law",
+          "payslip-pdf": "Tunisian payslip PDF showing CNSS, income tax and CSS"
+        },
+        "metaTitle": "Payroll software in Tunisia: CNSS, IRPP, HR",
+        "metaDescription": "Payroll and HR software for companies in Tunisia: CNSS, IRPP, CSS, payslips, returns and TEIF e-invoicing. Rate sets for 2025 to 2027.",
+        "headline": "PaieTN, payroll and HR software for companies in Tunisia",
+        "audience": "Tunisian companies, HR departments and accountants",
+        "country": "Tunisia",
+        "languages": "French and Arabic",
+        "platform": "Web browser, on Odoo 20",
+        "faq": [
+          {
+            "q": "Which payroll software should I use in Tunisia?",
+            "a": "It should calculate CNSS, IRPP and CSS, produce payslips and prepare returns. PaieTN does this, and adds HR and electronic invoicing."
+          },
+          {
+            "q": "Does it cover the 2027 finance law?",
+            "a": "Yes. Rate sets for 2025, 2026 and 2027 are included and editable. Have your accountant check them before the first payslip."
+          },
+          {
+            "q": "Does PaieTN handle El Fatoora e-invoicing?",
+            "a": "It generates the TEIF file, signs it and tracks its status. Exchange with TTN is done by hand on their portal, and TTN has not validated the format yet."
+          },
+          {
+            "q": "Which returns does it prepare?",
+            "a": "CNSS files, the monthly tax return, annex I of the employer return and the withholding certificate."
+          }
+        ]
+      },
+      "quincaillerie": {
+        "name": "Ma Quincaillerie",
+        "category": "Hardware store software · Tunisia",
+        "headline": "Ma Quincaillerie, hardware store software for Tunisia",
+        "summary": "Counter sales, stock, customer credit and purchasing for one or several shops.",
+        "description": "Ma Quincaillerie is management software for hardware and building-supply stores in Tunisia. It brings together counter sales, stock across several shops, customer credit, cheques and bills of exchange, purchasing and deliveries.",
+        "groups": [
+          {
+            "title": "Counter sales",
+            "points": [
+              "Typo-tolerant search, by size (“screw 4x40”) or barcode",
+              "Sell by piece, box or metre, with offcut tracking",
+              "Manager code for returns and discounts",
+              "Stamp duty, tax ID and withholding tax"
+            ]
+          },
+          {
+            "title": "Credit and worksites",
+            "points": [
+              "Credit limit and customer blocking at the till",
+              "Account per worksite, deposits and partial payments",
+              "Cheque and bill portfolio with due-date alerts",
+              "Customer statement, aged balance and email reminders"
+            ]
+          },
+          {
+            "title": "Stock and purchasing",
+            "points": [
+              "Several shops and depots, with transfers",
+              "Reordering suggested from your sales",
+              "Excel import of items and supplier prices, price-rise alerts",
+              "Delivery rounds and tool rental"
+            ]
+          }
+        ],
+        "limits": [
+          "Electronic invoicing (TEIF) is a separate module. It ships in simulation mode: real submission to TTN has not been tested yet.",
+          "Test your barcode scanner, printer and cash drawer before opening day.",
+          "Have your accountant validate legal rates and amounts."
+        ],
+        "shots": {
+          "articles": "Hardware store catalogue with prices in dinars and available stock",
+          "sales": "Counter sales history for two shops"
+        },
+        "metaTitle": "Hardware store software in Tunisia: POS and stock",
+        "metaDescription": "Hardware store management software for Tunisia: counter sales, multi-shop stock, customer credit, cheques, purchasing and deliveries. Request a demo.",
+        "audience": "Hardware, tool and building-supply stores with one or several points of sale",
+        "country": "Tunisia",
+        "languages": "French",
+        "platform": "Web browser, on Odoo 18, 19 or 20",
+        "faq": [
+          {
+            "q": "What software should a hardware store in Tunisia use?",
+            "a": "It should handle thousands of items, sales by metre or box, tradespeople's credit and cheques. Ma Quincaillerie covers these needs, with Tunisian stamp duty and tax ID."
+          },
+          {
+            "q": "Can it manage several shops and a depot?",
+            "a": "Yes. Each shop has its own till and stock, transfers between shops are tracked, and salespeople only see the shop they belong to."
+          },
+          {
+            "q": "How are customers who buy on credit tracked?",
+            "a": "Each customer has a limit. The till blocks sales above it, takes partial payments and keeps an account per worksite. Cheques and bills are followed until they are cashed or bounce."
+          },
+          {
+            "q": "Can I import my existing catalogue?",
+            "a": "Yes. Items are imported from Excel, with a preview, duplicate detection and a report."
+          }
+        ]
+      },
+      "cabinet-medical": {
+        "name": "Cabinet Médical",
+        "category": "Medical practice software · Tunisia",
+        "headline": "Cabinet Médical, medical practice software for Tunisia",
+        "summary": "Appointments, patient records, prescriptions, fees and CNAM claims.",
+        "description": "Cabinet Médical is software for doctors and group practices in Tunisia. It follows the patient from appointment to payment: waiting room, consultation, prescription, fee note and CNAM health insurance claim. The interface is available in French and Arabic.",
+        "groups": [
+          {
+            "title": "Front desk and calendar",
+            "points": [
+              "Calendar per practitioner, with no double booking",
+              "Live waiting room, reminders and online booking",
+              "Search by name, phone, national ID or file number",
+              "Import of your existing patients"
+            ]
+          },
+          {
+            "title": "Consultation",
+            "points": [
+              "Medical record, vital signs, history and lab result charts",
+              "A5 or A4 prescriptions, with alerts for recorded allergies",
+              "Certificates, letters and personal templates",
+              "Paediatrics, gynaecology, cardiology, dental and custom forms"
+            ]
+          },
+          {
+            "title": "Fees and CNAM",
+            "points": [
+              "Fee notes, receipts, daily cash and expenses",
+              "Third-party payment: patient share and CNAM share",
+              "Claim slips, deadlines, statements and rejections",
+              "Revenue sharing between practitioners"
+            ]
+          },
+          {
+            "title": "Confidentiality",
+            "points": [
+              "Front desk staff see no medical content",
+              "Record access log and justified emergency access",
+              "Lock after inactivity and encrypted backup"
+            ]
+          }
+        ],
+        "limits": [
+          "No connection to E-CNAM: the software prepares claim slips, submission stays manual.",
+          "The software makes no diagnosis. The doctor must import and validate the medicine list.",
+          "Electronic invoicing (TEIF) runs in simulation: nothing is sent to TTN for now.",
+          "Processing health data requires formalities with the INPDP, Tunisia's data protection authority, before go-live."
+        ],
+        "shots": {
+          "home": "Front desk home screen: today's appointments, waiting room and unpaid fees",
+          "agenda": "Weekly calendar of a practice with three practitioners",
+          "fees": "List of fee notes with their payment status"
+        },
+        "metaTitle": "Medical practice software in Tunisia (CNAM)",
+        "metaDescription": "Medical practice management software for Tunisia: appointments, patient records, prescriptions, fees and CNAM claim slips, in French and Arabic.",
+        "audience": "General practitioners, specialists, dentists and group practices",
+        "country": "Tunisia",
+        "languages": "French and Arabic",
+        "platform": "Web browser, on Odoo 18, 19 or 20",
+        "faq": [
+          {
+            "q": "Which software should a medical practice in Tunisia choose?",
+            "a": "Check three things: CNAM handling, separation between front desk and medical records, and language. Cabinet Médical prepares CNAM claim slips, hides medical content from the front desk and works in French or Arabic."
+          },
+          {
+            "q": "Is it connected to CNAM?",
+            "a": "No. It calculates the patient and CNAM shares, prepares claim slips, tracks deadlines and reconciles statements. Submission to CNAM stays manual."
+          },
+          {
+            "q": "Can the secretary see medical records?",
+            "a": "No. Secretaries see patient identity, the calendar and the cash desk. Consultations and prescriptions are reserved for authorised care staff, and every access is logged."
+          },
+          {
+            "q": "Which specialties are supported?",
+            "a": "General medicine, paediatrics, obstetrics and gynaecology, cardiology and dentistry have their own screens. For other specialties, the practice can build its own forms without a developer."
+          }
+        ]
+      },
+      "salle-de-sport": {
+        "name": "Ma Salle",
+        "category": "Gym software · Tunisia",
+        "headline": "Ma Salle, gym management software for Tunisia",
+        "summary": "Memberships, access control, group classes, coaches and till.",
+        "description": "Ma Salle is management software for gyms and fitness clubs in Tunisia. The front desk signs up, sells and takes payment on one screen, members book classes from their phone, and the manager follows retention and unpaid balances.",
+        "groups": [
+          {
+            "title": "Members and memberships",
+            "points": [
+              "Plans, session packs, freezes and payment schedules",
+              "Families, companies and minors with a legal guardian",
+              "Contract signed on a tablet",
+              "Unpaid balances and consent-based reminders"
+            ]
+          },
+          {
+            "title": "Access and classes",
+            "points": [
+              "Entry by badge or QR code, even during an internet outage",
+              "Schedule, bookings and waiting list",
+              "Coaches: private sessions and commissions",
+              "Member area on the phone, in French and Arabic"
+            ]
+          },
+          {
+            "title": "Management",
+            "points": [
+              "Dashboard: active members, renewals, retention, takings",
+              "Excel and PDF export",
+              "Shop, stock and till",
+              "Machines, maintenance, lockers and deposits"
+            ]
+          }
+        ],
+        "limits": [
+          "Access control has only been tested in simulation. Compatibility with your turnstile or reader must be checked before you buy.",
+          "No online payment of memberships.",
+          "Electronic invoicing (TEIF) runs in simulation: nothing is sent to TTN for now.",
+          "Have your accountant validate VAT on memberships. Biometrics are off by default."
+        ],
+        "shots": {
+          "dashboard": "Gym dashboard: active members, retention, takings and unpaid balances",
+          "planning": "Weekly group class schedule by activity and coach"
+        },
+        "metaTitle": "Gym management software in Tunisia",
+        "metaDescription": "Gym and fitness club software for Tunisia: memberships, badge and QR code access, group classes, coaches, till and unpaid balances. Request a demo.",
+        "audience": "Gyms, fitness clubs and class studios with one or several locations",
+        "country": "Tunisia",
+        "languages": "French; member area in French and Arabic",
+        "platform": "Web browser, on Odoo 18, 19 or 20",
+        "faq": [
+          {
+            "q": "What software can manage a gym in Tunisia?",
+            "a": "Good gym software combines memberships, access control, classes and the till. Ma Salle does this in Tunisian dinars, with cheque and instalment payments."
+          },
+          {
+            "q": "Is it compatible with my turnstile?",
+            "a": "The software supports badge and QR code readers, ZKTeco devices and relay boards. These links have only been tested in simulation, so we check your exact model with you before any order."
+          },
+          {
+            "q": "Can members book online?",
+            "a": "Yes. On their phone they see their membership and receipts, show their QR code and book classes. If a class is full, they join the waiting list."
+          },
+          {
+            "q": "Can I bring in members from an old file?",
+            "a": "Yes. An Excel template is provided: you fill it in, the software checks each line, then imports it."
+          }
+        ]
+      }
+    },
+    "facts": "At a glance",
+    "factLabels": {
+      "audience": "Who it's for",
+      "country": "Country",
+      "languages": "Interface languages",
+      "platform": "Runs on",
+      "price": "Price"
+    },
+    "priceValue": "On request, after a demo",
+    "faqTitle": "Questions about {name}",
+    "related": "Our other software",
+    "guide": "The guide"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "What software do you offer?",
+        "a": "Six ready-to-use products: point of sale, hardware store, medical practice, gym, payroll for Tunisia and payroll for France."
+      },
+      {
+        "q": "Can you build custom software?",
+        "a": "Yes. We create business applications, web platforms and Odoo modules, or adapt one of our products to your business."
+      },
+      {
+        "q": "Do you work with clients outside Tunisia?",
+        "a": "Yes. We work with clients in Tunisia, Europe, the Gulf and beyond, fully remotely, in French, English and Arabic."
+      },
+      {
+        "q": "How long does a website or MVP take?",
+        "a": "A business website usually takes 2–4 weeks. An MVP typically takes 6–10 weeks depending on scope. We give a clear timeline after a short discovery."
+      },
+      {
+        "q": "Will my website rank on Google?",
+        "a": "We build with technical SEO from day one: fast pages, clean structure, structured data and multilingual setup. Rankings also depend on content and competition, and we can advise on both."
+      },
+      {
+        "q": "Can you work with my existing team or product?",
+        "a": "Absolutely. We offer consulting, audits and freelance developers who plug into your existing workflow."
+      },
+      {
+        "q": "How do we start?",
+        "a": "Book a free 30-minute consultation or send us a message. We will reply within one business day."
+      }
+    ],
+    "intro": "Answers to what people ask before starting a project."
+  },
+  "cta": {
+    "title": "Have a project in mind?",
+    "text": "Tell us about it. The first consultation is free and there is no commitment.",
+    "book": "Request a free quote",
+    "contact": "Send a message"
+  },
+  "about": {
+    "title": "A small senior team that ships",
+    "subtitle": "Emberhive Studio helps businesses turn ideas into products customers actually use.",
+    "body": [
+      "We are a web and product studio based in Tunisia, working with founders, SMEs and teams across the world.",
+      "We combine engineering, design and go-to-market thinking, so what we build is not only well made but also found, understood and bought.",
+      "We keep the team small and senior: you talk directly to the people building your product."
+    ],
+    "valuesTitle": "What we value",
+    "values": [
+      {
+        "title": "Clarity",
+        "text": "Plain language, clear scope and honest timelines."
+      },
+      {
+        "title": "Quality",
+        "text": "Fast, accessible, maintainable code in modern TypeScript."
+      },
+      {
+        "title": "Results",
+        "text": "We measure success by your customers and growth, not by hours."
+      }
+    ]
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Practical notes on building and launching digital products.",
+    "read": "Read article",
+    "empty": "No articles yet.",
+    "back": "All articles"
+  },
+  "contact": {
+    "title": "Let's talk about your project",
+    "subtitle": "Send us a message or book a free consultation. We reply within one business day.",
+    "name": "Your name",
+    "email": "Email",
+    "company": "Company (optional)",
+    "service": "I'm interested in",
+    "message": "Tell us about your project",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you! Your message has been sent. We will reply shortly.",
+    "error": "Something went wrong. Please try again or email us directly.",
+    "invalid": "Please check the highlighted fields.",
+    "bookTitle": "Prefer a call?",
+    "bookText": "Pick a time for a free 30-minute consultation.",
+    "book": "Book a time",
+    "other": "Something else",
+    "custom": "Custom software"
+  },
+  "footer": {
+    "tagline": "Web & product studio. Tunisia and worldwide.",
+    "rights": "All rights reserved.",
+    "contact": "Contact",
+    "location": "Tunisia · Working worldwide",
+    "company": "Studio"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist.",
+    "home": "Back to home"
+  },
+  "topbar": {
+    "whatsapp": "WhatsApp",
+    "whatsappLabel": "Chat on WhatsApp"
+  },
+  "promises": {
+    "items": [
+      {
+        "title": "Free quote in 24h",
+        "text": "No commitment"
+      },
+      {
+        "title": "FR · EN · AR",
+        "text": "Projects in 3 languages"
+      },
+      {
+        "title": "Tunisia & worldwide",
+        "text": "Fully remote delivery"
+      },
+      {
+        "title": "Senior team",
+        "text": "You talk to the builders"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Modern stack, built to rank and scale",
+    "items": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "Odoo",
+      "Java",
+      "PostgreSQL"
+    ]
+  },
+  "showcase": {
+    "title": "Look inside our software",
+    "subtitle": "Ready-to-use software that we build and sell.",
+    "viewAll": "View all products",
+    "viewCase": "View product"
+  },
+  "band": {
+    "title": "Don't see what you need?",
+    "text": "We adapt existing software or build your own.",
+    "cta": "Build my solution"
+  },
+  "custom": {
+    "title": "Software built around the way you work",
+    "subtitle": "Custom development in Tunisia and remotely: business applications, web platforms and Odoo modules.",
+    "intro": "Custom development means creating software that fits the way you work, when off-the-shelf tools force you to work around them. We start from your need, not from a catalogue.",
+    "builder": {
+      "title": "Describe your solution in 4 steps",
+      "intro": "Your answers fill in the contact form. You review everything before sending.",
+      "sector": "1. Your business",
+      "needs": "2. What the software should do",
+      "start": "3. Where you are starting from",
+      "when": "4. Your timeline",
+      "needsHint": "Choose as many as you like",
+      "sectors": {
+        "retail": "Retail",
+        "hardware": "Hardware and building supplies",
+        "health": "Healthcare",
+        "sport": "Sport and leisure",
+        "hr": "Payroll and HR",
+        "services": "Services",
+        "industry": "Industry and logistics",
+        "other": "Something else"
+      },
+      "needsList": {
+        "sales": "Sell and take payments",
+        "stock": "Manage stock",
+        "booking": "Take bookings",
+        "customers": "Keep track of customers",
+        "billing": "Send invoices",
+        "portal": "Give customers access",
+        "mobile": "Work on the phone",
+        "reports": "Follow the numbers",
+        "connect": "Connect existing tools"
+      },
+      "starts": {
+        "idea": "An idea",
+        "excel": "Excel or paper",
+        "tool": "Software to replace",
+        "extend": "Software to extend"
+      },
+      "whens": {
+        "soon": "As soon as possible",
+        "quarter": "Within 3 months",
+        "later": "Later",
+        "unsure": "Not sure yet"
+      },
+      "match": "{name} already covers part of this need and can be adapted.",
+      "matchLink": "See {name}",
+      "summary": "Your request",
+      "empty": "Choose at least your business to see the summary.",
+      "cta": "Request a free quote",
+      "msg": {
+        "sector": "Business",
+        "needs": "Needs",
+        "start": "Starting point",
+        "when": "Timeline",
+        "more": "Details:"
+      }
+    },
+    "buildTitle": "What we can build",
+    "build": [
+      {
+        "title": "Business applications",
+        "text": "Sales, stock, records, schedules, till: a tool that follows your rules and documents."
+      },
+      {
+        "title": "Web platforms and portals",
+        "text": "Customer area, booking, marketplace or dashboard, usable on a phone."
+      },
+      {
+        "title": "Odoo modules",
+        "text": "New features, Tunisian or French rules, and migration of your data to Odoo."
+      },
+      {
+        "title": "Automation and integrations",
+        "text": "Excel imports, data exchange between tools, public data collection, PDF documents."
+      }
+    ],
+    "compareTitle": "Adapt or start from scratch?",
+    "compareIntro": "Starting from existing software is often faster. Here is how to choose.",
+    "compareHead": [
+      "",
+      "Adapt one of our products",
+      "Build new software"
+    ],
+    "compare": [
+      [
+        "Right if",
+        "your business resembles one of our products",
+        "your business or idea is unusual"
+      ],
+      [
+        "Time",
+        "shorter, the base already exists",
+        "longer, with a first version limited to the essentials"
+      ],
+      [
+        "Budget",
+        "lower to start",
+        "higher, spread over stages"
+      ],
+      [
+        "Freedom",
+        "within the original product",
+        "complete"
+      ]
+    ],
+    "stepsTitle": "How a project runs",
+    "steps": [
+      {
+        "title": "Understand",
+        "text": "A free conversation about your business, your documents and what wastes your time."
+      },
+      {
+        "title": "Scope",
+        "text": "A written scope, timeline and price before any code is written."
+      },
+      {
+        "title": "Build",
+        "text": "A demo every week. You try it, we adjust."
+      },
+      {
+        "title": "Go live",
+        "text": "Data migration, team training and follow-up after launch."
+      }
+    ],
+    "faqTitle": "Questions about custom software",
+    "faq": [
+      {
+        "q": "How much does custom software cost in Tunisia?",
+        "a": "The price depends on the number of screens, users and connections with other tools. We give a free quote after a first conversation, split into stages so you can start small."
+      },
+      {
+        "q": "How long does it take?",
+        "a": "A first version usually takes 6 to 10 weeks. Adapting existing software is faster."
+      },
+      {
+        "q": "Is custom or ready-made software better?",
+        "a": "Choose ready-made software if it covers most of your need. Choose custom if you would have to change the way you work to fit the tool."
+      },
+      {
+        "q": "Can you bring in my Excel files?",
+        "a": "Yes. We import your data and check duplicates with you before go-live."
+      },
+      {
+        "q": "Do you work with clients outside Tunisia?",
+        "a": "Yes, fully remotely, in French, English or Arabic."
+      }
+    ]
+  },
+  "pageFaq": {
+    "products": {
+      "title": "Which software is right for you?",
+      "items": [
+        {
+          "q": "Which management software should my shop in Tunisia use?",
+          "a": "Caissa suits boutiques and grocery stores, with a till and customer credit. Ma Quincaillerie is made for hardware stores, with sales by the metre, several shops and worksite accounts."
+        },
+        {
+          "q": "Do you offer payroll software for both Tunisia and France?",
+          "a": "Yes, as two separate products. PaieTN handles CNSS, IRPP and CSS for Tunisia. Paieo handles French private-sector payroll."
+        },
+        {
+          "q": "Does your software work with Odoo?",
+          "a": "Yes. All six products run on Odoo."
+        },
+        {
+          "q": "How much does your software cost?",
+          "a": "Prices are quoted after a demo, based on your business and number of users."
+        }
+      ]
+    },
+    "services": {
+      "title": "Questions about our services",
+      "items": [
+        {
+          "q": "What services does Emberhive Studio offer?",
+          "a": "Website and web application development, digital product development, launch support, consulting and freelance developers."
+        },
+        {
+          "q": "Which service should I start with?",
+          "a": "If your idea is still vague, start with a free 30-minute consultation. If your need is clear, request a quote directly."
+        },
+        {
+          "q": "Do you work with small businesses?",
+          "a": "Yes. We work with independent professionals, SMEs and larger teams, and we split projects into stages."
+        }
+      ]
+    },
+    "about": {
+      "title": "Questions about the studio",
+      "items": [
+        {
+          "q": "What is Emberhive Studio?",
+          "a": "Emberhive Studio is a web and software studio based in Tunisia. It builds websites, custom applications and its own business software for clients in Tunisia and abroad."
+        },
+        {
+          "q": "Where is Emberhive Studio located?",
+          "a": "The studio is based in Tunisia and works remotely with clients worldwide."
+        },
+        {
+          "q": "Which languages do you work in?",
+          "a": "French, English and Arabic."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Before you write to us",
+      "items": [
+        {
+          "q": "Is the quote free?",
+          "a": "Yes. The quote and the first 30-minute consultation are free, with no commitment."
+        },
+        {
+          "q": "When will I get a reply?",
+          "a": "Within one business day."
+        },
+        {
+          "q": "How do I request a software demo?",
+          "a": "Choose the product in the form and describe your business. We then suggest a time."
+        }
+      ]
+    }
+  },
+  "hive": {
+    "label": "Emberhive's software, one per cell",
+    "yours": "Your project"
+  }
+}

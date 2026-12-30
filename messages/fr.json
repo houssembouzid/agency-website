@@ -1,0 +1,1059 @@
+{
+  "meta": {
+    "home": {
+      "title": "Agence web et logiciels sur mesure en Tunisie | Emberhive Studio",
+      "description": "Emberhive Studio crée des sites web, des applications sur mesure et des logiciels de gestion pour les entreprises en Tunisie et à l'international. Devis gratuit."
+    },
+    "services": {
+      "title": "Services web et développement en Tunisie",
+      "description": "Développement web, création de produits digitaux, lancement, conseil et développeurs freelance : les services d'Emberhive Studio, en Tunisie et à distance."
+    },
+    "products": {
+      "title": "Logiciels de gestion en Tunisie : caisse, paie, métiers",
+      "description": "Logiciels de caisse, paie, cabinet médical, salle de sport et quincaillerie. Développés en Tunisie par Emberhive Studio."
+    },
+    "about": {
+      "title": "À propos d'Emberhive Studio, studio web en Tunisie",
+      "description": "Découvrez Emberhive Studio : une petite équipe senior qui construit des produits web pour des clients en Tunisie et dans le monde."
+    },
+    "blog": {
+      "title": "Blog : web, logiciels et lancement de produit",
+      "description": "Articles pratiques sur le développement web, la création et le lancement de produits par l'équipe Emberhive Studio."
+    },
+    "contact": {
+      "title": "Contact et devis gratuit",
+      "description": "Parlez-nous de votre projet ou réservez une consultation gratuite de 30 minutes avec Emberhive Studio."
+    },
+    "custom": {
+      "title": "Développement de logiciel sur mesure en Tunisie",
+      "description": "Faites développer votre application métier, votre plateforme web ou votre module Odoo. Décrivez votre besoin en 4 étapes et recevez un devis gratuit."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "products": "Produits",
+    "custom": "Sur mesure",
+    "about": "À propos",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cta": "Consultation gratuite",
+    "menu": "Menu",
+    "language": "Langue",
+    "breadcrumb": "Fil d'Ariane",
+    "seeAlso": "Voir aussi",
+    "aboutLink": "Découvrir le studio"
+  },
+  "hero": {
+    "title": "Sites web et logiciels de gestion, conçus en Tunisie",
+    "subtitle": "Emberhive Studio développe des sites web, des applications sur mesure et six logiciels prêts à l'emploi : caisse, quincaillerie, cabinet médical, salle de sport et paie. Pour des clients en Tunisie et à l'étranger.",
+    "cta1": "Demander un devis gratuit",
+    "brief": {
+      "label": "Décrivez votre projet",
+      "placeholder": "Décrivez votre projet : une boutique en ligne, une application de réservation, un produit à lancer…",
+      "services": "Type de besoin"
+    },
+    "cta2": "Voir nos logiciels",
+    "pick": "Choisir un logiciel à afficher",
+    "demoNote": "Des données de démonstration, dans le vrai logiciel."
+  },
+  "services": {
+    "title": "Ce que nous faisons",
+    "subtitle": "De la première idée aux premiers clients — une seule équipe, de bout en bout.",
+    "learnMore": "En savoir plus",
+    "items": {
+      "web-development": {
+        "title": "Développement web",
+        "short": "Sites et applications web rapides et optimisés SEO avec Next.js et TypeScript.",
+        "description": "Nous développons des sites, applications web et boutiques en ligne performants, bien positionnés sur Google et conçus pour convertir les visiteurs en clients.",
+        "points": [
+          "Next.js, React et TypeScript",
+          "SEO technique et Core Web Vitals",
+          "Sites multilingues (FR / EN / AR) avec support RTL",
+          "CMS, e-commerce et intégrations de paiement"
+        ],
+        "metaTitle": "Création de site web en Tunisie",
+        "metaDescription": "Création de sites web, boutiques en ligne et applications web en Tunisie. Sites rapides, bien référencés, en français, anglais et arabe. Devis gratuit.",
+        "faq": [
+          {
+            "q": "Combien de temps faut-il pour créer un site web ?",
+            "a": "Un site vitrine prend généralement 2 à 4 semaines. Une boutique en ligne ou une application dépend du périmètre : nous donnons un calendrier après un court cadrage."
+          },
+          {
+            "q": "Le site sera-t-il en plusieurs langues ?",
+            "a": "Oui, si vous le souhaitez. Nous livrons des sites en français, anglais et arabe, avec l'affichage de droite à gauche."
+          },
+          {
+            "q": "Le référencement est-il inclus ?",
+            "a": "Le SEO technique est inclus : vitesse, structure, données structurées et plan du site. Le classement dépend aussi du contenu et de la concurrence."
+          }
+        ]
+      },
+      "product-development": {
+        "title": "Développement de produit",
+        "short": "De l'idée au MVP, puis à un produit qui passe à l'échelle.",
+        "description": "Nous transformons votre idée en produit réel : cadrage, design UX, développement et itérations basées sur les retours des utilisateurs.",
+        "points": [
+          "Cadrage et définition du produit",
+          "Design UX/UI et prototypage",
+          "MVP en quelques semaines",
+          "Architecture évolutive et cloud"
+        ],
+        "metaTitle": "Développement de produit digital et MVP",
+        "metaDescription": "De l'idée au MVP puis au produit complet : cadrage, design UX/UI, développement et itérations. Emberhive Studio, équipe de développeurs en Tunisie.",
+        "faq": [
+          {
+            "q": "Qu'est-ce qu'un MVP ?",
+            "a": "C'est une première version limitée à l'essentiel. Elle sert à tester votre idée avec de vrais utilisateurs avant d'investir davantage."
+          },
+          {
+            "q": "Combien de temps prend un MVP ?",
+            "a": "En général 6 à 10 semaines selon le périmètre, avec une démo chaque semaine."
+          },
+          {
+            "q": "Faut-il un cahier des charges ?",
+            "a": "Non. Une description simple de votre idée suffit pour commencer : nous rédigeons le périmètre avec vous."
+          }
+        ]
+      },
+      "product-launch": {
+        "title": "Lancement de produit",
+        "short": "Allez sur le marché avec un plan clair, une page efficace et des résultats mesurables.",
+        "description": "Un bon produit mérite un bon lancement. Nous préparons votre positionnement, vos pages de lancement, vos analytics et votre plan de lancement.",
+        "points": [
+          "Positionnement et messages",
+          "Pages de lancement et listes d'attente",
+          "Analytics et suivi des conversions",
+          "Itérations après lancement"
+        ],
+        "metaTitle": "Lancement de produit digital : plan et page",
+        "metaDescription": "Préparez le lancement de votre produit : positionnement, page de lancement, liste d'attente, mesure des conversions et améliorations après la mise en ligne.",
+        "faq": [
+          {
+            "q": "Quand faut-il préparer le lancement ?",
+            "a": "Avant la fin du développement. Le positionnement et la page de lancement peuvent avancer en parallèle."
+          },
+          {
+            "q": "Lancez-vous aussi des produits que vous n'avez pas développés ?",
+            "a": "Oui. Nous pouvons travailler sur un produit existant, avec votre équipe."
+          },
+          {
+            "q": "Comment mesurez-vous le résultat ?",
+            "a": "Nous suivons les visites, les inscriptions et les ventes dès le premier jour, puis nous corrigeons ce qui bloque."
+          }
+        ]
+      },
+      "consulting": {
+        "title": "Conseil",
+        "short": "Conseil technique et produit senior, quand vous en avez besoin.",
+        "description": "Revue d'architecture, choix technologiques, audits SEO et stratégie produit : des conseils concrets et applicables immédiatement.",
+        "points": [
+          "Audits techniques et d'architecture",
+          "Audits SEO et performance",
+          "Stratégie produit et roadmap",
+          "Coaching d'équipe et revues de code"
+        ],
+        "metaTitle": "Conseil technique, audit SEO et audit web",
+        "metaDescription": "Audit technique, audit SEO, choix technologiques et stratégie produit : des conseils concrets pour votre site ou votre logiciel, en Tunisie ou à distance.",
+        "faq": [
+          {
+            "q": "Que contient un audit ?",
+            "a": "Un état des lieux, une liste de problèmes classés par importance et des actions concrètes à mener."
+          },
+          {
+            "q": "Pouvez-vous auditer un site fait par une autre agence ?",
+            "a": "Oui. Il nous faut seulement un accès en lecture au code ou au site."
+          },
+          {
+            "q": "Intervenez-vous à distance ?",
+            "a": "Oui, en Tunisie comme à l'étranger, en français, en anglais ou en arabe."
+          }
+        ]
+      },
+      "freelance": {
+        "title": "Freelance et développeurs dédiés",
+        "short": "Renforcez votre équipe avec des développeurs expérimentés, à la demande.",
+        "description": "Besoin de renfort ? Travaillez avec nos développeurs sur un projet, à temps partiel ou sur la durée, intégrés à votre façon de travailler.",
+        "points": [
+          "Modèles d'engagement flexibles",
+          "Développeurs full-stack seniors",
+          "Vos outils, votre fuseau horaire",
+          "Communication claire et démos hebdomadaires"
+        ],
+        "metaTitle": "Développeurs freelance en Tunisie",
+        "metaDescription": "Renforcez votre équipe avec des développeurs full-stack en Tunisie : React, Next.js, Node.js, Odoo. Au projet, à temps partiel ou sur la durée.",
+        "faq": [
+          {
+            "q": "Sur quelle durée peut-on travailler ensemble ?",
+            "a": "Au projet, à temps partiel ou sur plusieurs mois. La formule s'adapte à votre charge."
+          },
+          {
+            "q": "Avec quelles technologies travaillez-vous ?",
+            "a": "React, Next.js, TypeScript, Node.js, Python, Java et Odoo."
+          },
+          {
+            "q": "Le code nous appartient-il ?",
+            "a": "Les conditions de propriété et de licence du code sont écrites dans le contrat avant de commencer."
+          }
+        ]
+      }
+    },
+    "faqTitle": "Questions sur ce service"
+  },
+  "process": {
+    "title": "Notre méthode",
+    "steps": [
+      {
+        "title": "Découvrir",
+        "text": "Nous comprenons votre activité, vos utilisateurs et vos objectifs, puis définissons un périmètre clair."
+      },
+      {
+        "title": "Concevoir",
+        "text": "Maquettes et interface validées avant d'écrire la moindre ligne de code."
+      },
+      {
+        "title": "Développer",
+        "text": "Démos hebdomadaires, code TypeScript propre et pages rapides et accessibles."
+      },
+      {
+        "title": "Lancer et grandir",
+        "text": "Nous livrons, mesurons et améliorons avec vous."
+      }
+    ]
+  },
+  "products": {
+    "title": "Nos produits",
+    "subtitle": "Des logiciels de gestion prêts à l'emploi pour les commerces, les cabinets, les salles de sport et les services RH.",
+    "features": "Ce qu'il fait",
+    "limits": "À savoir avant d'acheter",
+    "screenshots": "Aperçu",
+    "screenshotsNote": "Captures réalisées avec des données de démonstration.",
+    "demo": "Demander une démo",
+    "demoText": "Voyez {name} fonctionner sur votre cas. Prix sur demande.",
+    "back": "Tous les produits",
+    "mock": {
+      "title": "Bulletin de paie",
+      "gross": "Salaire brut",
+      "contributions": "Cotisations salariales",
+      "social": "Montant net social",
+      "tax": "Prélèvement à la source",
+      "net": "Net payé",
+      "note": "Illustration avec des montants d'exemple."
+    },
+    "items": {
+      "caissa": {
+        "name": "Caissa",
+        "category": "Logiciel de caisse · Tunisie",
+        "summary": "La caisse des commerces tunisiens : droit de timbre, TVA et carnet de crédit client.",
+        "description": "Caissa est un point de vente basé sur Odoo, adapté aux commerces en Tunisie. Il imprime des tickets conformes à vos habitudes (matricule fiscal, TVA par taux, droit de timbre) et remplace le carnet de crédit papier.",
+        "groups": [
+          {
+            "title": "Caisse à la tunisienne",
+            "points": [
+              "Droit de timbre appliqué selon vos barèmes",
+              "Ticket avec TVA détaillée par taux et matricule fiscal",
+              "Arrondi des espèces à 50 ou 100 millimes"
+            ]
+          },
+          {
+            "title": "Crédit client",
+            "points": [
+              "Plafond global ou par client, avec avertissement ou refus",
+              "Blocage d'un client et règlements partiels par tout moyen de paiement",
+              "Ancien et nouveau solde sur le ticket, liste des débiteurs et relevé imprimable",
+              "Fonctionne hors ligne avec le dernier solde connu"
+            ]
+          },
+          {
+            "title": "À votre marque",
+            "points": [
+              "Votre nom, logo et couleur sur la caisse, les tickets et l'afficheur client",
+              "Même identité sur l'écran de connexion et les e-mails"
+            ]
+          }
+        ],
+        "limits": [
+          "Caissa n'est pas une caisse enregistreuse homologuée.",
+          "Les montants proposés par défaut sont à valider par votre comptable."
+        ],
+        "shots": {
+          "sale": "Vente en cours dans la caisse : panier, total en dinars et articles",
+          "credit-limit": "Écran de paiement signalant un plafond de crédit client dépassé",
+          "customers": "Liste des clients avec leur solde de crédit et les clients bloqués",
+          "receipt": "Ticket de caisse avec droit de timbre et TVA détaillée"
+        },
+        "metaTitle": "Logiciel de caisse en Tunisie avec crédit client",
+        "metaDescription": "Logiciel de caisse pour commerces en Tunisie : droit de timbre, TVA par taux, matricule fiscal et carnet de crédit client. Demandez une démo de Caissa.",
+        "headline": "Caissa, logiciel de caisse pour les commerces en Tunisie",
+        "audience": "Commerces de détail, supérettes et boutiques",
+        "country": "Tunisie",
+        "languages": "Français et arabe",
+        "platform": "Navigateur web, sur Odoo 20",
+        "faq": [
+          {
+            "q": "Quel logiciel de caisse choisir en Tunisie ?",
+            "a": "Il doit gérer le droit de timbre, la TVA par taux, le matricule fiscal et l'arrondi en millimes. Caissa couvre ces points et ajoute un carnet de crédit client."
+          },
+          {
+            "q": "La caisse fonctionne-t-elle sans internet ?",
+            "a": "Oui. La vente continue pendant une coupure, avec le dernier solde de crédit connu. Les ventes sont envoyées au retour de la connexion."
+          },
+          {
+            "q": "Comment remplacer le carnet de crédit papier ?",
+            "a": "Chaque client a un solde et un plafond. La caisse avertit ou refuse au-delà, accepte les règlements partiels et imprime l'ancien et le nouveau solde sur le ticket."
+          },
+          {
+            "q": "Caissa est-elle une caisse homologuée ?",
+            "a": "Non. C'est un logiciel de point de vente, pas une caisse enregistreuse homologuée. Voyez avec votre comptable les obligations de votre activité."
+          }
+        ]
+      },
+      "paieo": {
+        "name": "Paieo",
+        "category": "Logiciel de paie · France",
+        "summary": "La paie française du secteur privé dans Odoo : bulletins 2027, cotisations et fin de contrat.",
+        "description": "Paieo calcule la paie des employeurs privés français au régime général, directement dans Odoo. Les paramètres légaux sont datés et modifiables, pour suivre les changements de taux.",
+        "groups": [
+          {
+            "title": "Bulletins de paie",
+            "points": [
+              "Bulletins 2027 avec montant net social",
+              "Urssaf, Agirc-Arrco et réduction générale",
+              "Heures supplémentaires et prélèvement à la source"
+            ]
+          },
+          {
+            "title": "Vie du contrat",
+            "points": [
+              "Arrêts maladie et congés payés",
+              "Solde de tout compte et certificat de travail"
+            ]
+          },
+          {
+            "title": "Clôture du mois",
+            "points": [
+              "Livre de paie et état des charges",
+              "Fichier de virement SEPA (l'application n'envoie aucun paiement)",
+              "Écritures comptables"
+            ]
+          }
+        ],
+        "limits": [
+          "Paieo ne produit pas la DSN (déclaration mensuelle et signalements) : utilisez un autre outil pour la déposer.",
+          "Non couverts : secteur public, caisses du BTP, MSA, intermittents, VRP, journalistes et mandataires sociaux.",
+          "Les taux sont à valider par un gestionnaire de paie ou un expert-comptable."
+        ],
+        "shots": {},
+        "metaTitle": "Logiciel de paie française pour Odoo",
+        "metaDescription": "Paieo gère la paie du secteur privé français dans Odoo : bulletins 2027, montant net social, Urssaf, Agirc-Arrco, prélèvement à la source.",
+        "headline": "Paieo, logiciel de paie française pour Odoo",
+        "audience": "Employeurs privés français du régime général",
+        "country": "France",
+        "languages": "Français",
+        "platform": "Navigateur web, sur Odoo 18, 19 ou 20",
+        "faq": [
+          {
+            "q": "Peut-on faire la paie française avec Odoo ?",
+            "a": "Oui, avec un module dédié. Paieo ajoute à Odoo les bulletins, les cotisations, le prélèvement à la source et les écritures comptables du secteur privé français."
+          },
+          {
+            "q": "Paieo envoie-t-il la DSN ?",
+            "a": "Non. La DSN doit être déposée avec un autre outil. Paieo produit le livre de paie et l'état des charges."
+          },
+          {
+            "q": "Que se passe-t-il quand les taux changent ?",
+            "a": "Les paramètres légaux sont datés et modifiables. Vous ajoutez les nouvelles valeurs avec leur date d'effet, sans toucher au code."
+          },
+          {
+            "q": "Quels employeurs ne sont pas couverts ?",
+            "a": "Le secteur public, le BTP, le régime agricole (MSA), les intermittents, les VRP, les journalistes et les mandataires sociaux."
+          }
+        ]
+      },
+      "paietn": {
+        "name": "PaieTN",
+        "category": "Paie, RH et facturation électronique · Tunisie",
+        "summary": "Paie tunisienne, RH et facture électronique TEIF dans une seule application.",
+        "description": "PaieTN couvre la paie et les RH des entreprises tunisiennes ainsi que la facturation électronique, sur Odoo. Les barèmes 2025, 2026 et 2027 sont fournis et restent modifiables.",
+        "groups": [
+          {
+            "title": "Calcul de la paie",
+            "points": [
+              "CNSS (dont fonds de perte d'emploi), retraite complémentaire et accidents du travail",
+              "IRPP, CSS, déductions familiales et frais professionnels, TFP et FOPROLOS",
+              "Heures supplémentaires, primes, 13e mois, avantages en nature et congés sans solde",
+              "Avances, prêts, grilles salariales et gratification de fin de service"
+            ]
+          },
+          {
+            "title": "Ressources humaines",
+            "points": [
+              "Dossiers des salariés, avec documents manquants ou bientôt expirés",
+              "Congés, évaluations, formations et discipline",
+              "Visites médicales et accidents du travail, avec délai de déclaration",
+              "Fin de CDD et de période d'essai, attestations en PDF"
+            ]
+          },
+          {
+            "title": "Déclarations et exports",
+            "points": [
+              "Exports CNSS, impôts mensuels et déclaration de l'employeur (annexe I)",
+              "Fichier de virement bancaire avec contrôle du RIB",
+              "Bulletin PDF, certificat de retenue, livre de paie et écriture comptable"
+            ]
+          },
+          {
+            "title": "Facture électronique",
+            "points": [
+              "XML au format TEIF avec signature XAdES (fichier .p12 ou clé externe)",
+              "Suivi des statuts : signée, envoyée, acceptée, rejetée",
+              "Référence TTN et QR code sur la facture, plus un simulateur"
+            ]
+          }
+        ],
+        "limits": [
+          "Le format de facture électronique n'a pas encore été validé par TTN : testez-le avant tout usage réel.",
+          "L'échange avec TTN (El Fatoora) se fait manuellement, via leur portail.",
+          "Les barèmes sont à vérifier avec votre expert-comptable."
+        ],
+        "shots": {
+          "payslip": "Saisie d'un bulletin de paie tunisien avec heures supplémentaires et avance",
+          "rates": "Barème IRPP de la loi de finances 2027",
+          "payslip-pdf": "Bulletin de paie tunisien au format PDF avec CNSS, IRPP et CSS"
+        },
+        "metaTitle": "Logiciel de paie en Tunisie : CNSS, IRPP, RH",
+        "metaDescription": "Logiciel de paie et RH pour entreprises en Tunisie : CNSS, IRPP, CSS, bulletins, déclarations et facture électronique TEIF. Barèmes 2025 à 2027.",
+        "headline": "PaieTN, logiciel de paie et RH pour les entreprises en Tunisie",
+        "audience": "PME et entreprises tunisiennes, services RH et comptables",
+        "country": "Tunisie",
+        "languages": "Français et arabe",
+        "platform": "Navigateur web, sur Odoo 20",
+        "faq": [
+          {
+            "q": "Quel logiciel de paie utiliser en Tunisie ?",
+            "a": "Il doit calculer la CNSS, l'IRPP et la CSS, produire les bulletins et préparer les déclarations. PaieTN le fait, et ajoute les RH et la facture électronique."
+          },
+          {
+            "q": "La loi de finances 2027 est-elle prise en compte ?",
+            "a": "Oui. Les barèmes 2025, 2026 et 2027 sont inclus et modifiables. Faites-les vérifier par votre expert-comptable avant le premier bulletin."
+          },
+          {
+            "q": "PaieTN gère-t-il la facture électronique El Fatoora ?",
+            "a": "Il génère le fichier TEIF, le signe et suit son état. L'échange avec TTN se fait à la main sur leur portail, et le format n'est pas encore validé par TTN."
+          },
+          {
+            "q": "Quelles déclarations sont préparées ?",
+            "a": "Les fichiers CNSS, la déclaration mensuelle des impôts, l'annexe I de la déclaration d'employeur et le certificat de retenue à la source."
+          }
+        ]
+      },
+      "quincaillerie": {
+        "name": "Ma Quincaillerie",
+        "category": "Logiciel de quincaillerie · Tunisie",
+        "headline": "Ma Quincaillerie, logiciel de gestion pour quincailleries en Tunisie",
+        "summary": "Comptoir, stock, crédit client et achats, pour une ou plusieurs boutiques.",
+        "description": "Ma Quincaillerie est un logiciel de gestion pour les quincailleries et magasins de matériaux en Tunisie. Il réunit la vente au comptoir, le stock de plusieurs magasins, le carnet de crédit, les chèques et traites, les achats et les livraisons.",
+        "groups": [
+          {
+            "title": "Vente au comptoir",
+            "points": [
+              "Recherche tolérante aux fautes, par dimension (« vis 4x40 ») ou par code-barres",
+              "Vente à la pièce, à la boîte ou au mètre, avec gestion des chutes",
+              "Accord du responsable par code pour les retours et les remises",
+              "Droit de timbre, matricule fiscal et retenue à la source"
+            ]
+          },
+          {
+            "title": "Crédit et chantiers",
+            "points": [
+              "Plafond et blocage du client en caisse",
+              "Compte par chantier, acomptes et règlements partiels",
+              "Portefeuille de chèques et traites, avec alerte d'échéance",
+              "Relevé client, balance âgée et relances par e-mail"
+            ]
+          },
+          {
+            "title": "Stock et achats",
+            "points": [
+              "Plusieurs magasins et dépôts, avec transferts",
+              "Réapprovisionnement proposé d'après les ventes",
+              "Import Excel des articles et des tarifs fournisseurs, alerte de hausse de prix",
+              "Tournées de livraison et location d'outillage"
+            ]
+          }
+        ],
+        "limits": [
+          "La facture électronique (TEIF) est un module vendu à part. Il est livré en mode simulation : l'envoi réel à TTN n'a pas encore été testé.",
+          "Douchette, imprimante et tiroir-caisse sont à tester avec votre propre matériel avant l'ouverture.",
+          "Les taux et montants légaux sont à valider par votre comptable."
+        ],
+        "shots": {
+          "articles": "Catalogue d'articles de quincaillerie avec prix en dinars et stock disponible",
+          "sales": "Historique des ventes au comptoir de deux magasins"
+        },
+        "metaTitle": "Logiciel de quincaillerie en Tunisie : caisse et stock",
+        "metaDescription": "Logiciel de gestion pour quincaillerie en Tunisie : vente au comptoir, stock multi-magasins, crédit client, chèques et traites, achats. Demandez une démo.",
+        "audience": "Quincailleries, magasins de matériaux et d'outillage, avec un ou plusieurs points de vente",
+        "country": "Tunisie",
+        "languages": "Français",
+        "platform": "Navigateur web, sur Odoo 18, 19 ou 20",
+        "faq": [
+          {
+            "q": "Quel logiciel utiliser pour gérer une quincaillerie en Tunisie ?",
+            "a": "Un logiciel de quincaillerie doit gérer les milliers de références, la vente au mètre ou à la boîte, le crédit des artisans et les chèques. Ma Quincaillerie couvre ces besoins, avec le droit de timbre et le matricule fiscal tunisiens."
+          },
+          {
+            "q": "Peut-on gérer plusieurs magasins et un dépôt ?",
+            "a": "Oui. Chaque magasin a sa caisse et son stock, les transferts entre magasins sont suivis, et un vendeur ne voit que le magasin auquel il est rattaché."
+          },
+          {
+            "q": "Comment sont suivis les clients qui achètent à crédit ?",
+            "a": "Chaque client a un plafond. La caisse bloque la vente au-delà, encaisse les règlements partiels et tient un compte par chantier. Les chèques et traites sont suivis jusqu'à l'encaissement ou l'impayé."
+          },
+          {
+            "q": "Peut-on importer un catalogue existant ?",
+            "a": "Oui. Les articles s'importent depuis Excel, avec un aperçu, la détection des doublons et un rapport."
+          }
+        ]
+      },
+      "cabinet-medical": {
+        "name": "Cabinet Médical",
+        "category": "Logiciel de cabinet médical · Tunisie",
+        "headline": "Cabinet Médical, logiciel de gestion pour médecins en Tunisie",
+        "summary": "Agenda, dossier patient, ordonnances, honoraires et bordereaux CNAM.",
+        "description": "Cabinet Médical est un logiciel pour les médecins et cabinets de groupe en Tunisie. Il suit le patient du rendez-vous à l'encaissement : salle d'attente, consultation, ordonnance, note d'honoraires et prise en charge CNAM. L'interface existe en français et en arabe.",
+        "groups": [
+          {
+            "title": "Accueil et agenda",
+            "points": [
+              "Agenda par praticien, sans double réservation d'un créneau",
+              "Salle d'attente en direct, rappels et réservation en ligne",
+              "Recherche par nom, téléphone, CIN ou numéro de dossier",
+              "Import de vos patients existants"
+            ]
+          },
+          {
+            "title": "Consultation",
+            "points": [
+              "Dossier médical, constantes, antécédents, courbes d'analyses",
+              "Ordonnances A5 ou A4, avec alerte d'allergie enregistrée",
+              "Certificats, courriers et modèles personnels",
+              "Pédiatrie, gynécologie, cardiologie, dentaire et formulaires libres"
+            ]
+          },
+          {
+            "title": "Honoraires et CNAM",
+            "points": [
+              "Notes d'honoraires, reçus, caisse journalière et dépenses",
+              "Tiers payant : part du patient et part de la CNAM",
+              "Bordereaux, délais, décomptes et rejets",
+              "Répartition des recettes entre praticiens"
+            ]
+          },
+          {
+            "title": "Confidentialité",
+            "points": [
+              "Le secrétariat ne voit aucun contenu médical",
+              "Journal des accès aux dossiers, accès d'urgence motivé",
+              "Verrouillage après inactivité et sauvegarde chiffrée"
+            ]
+          }
+        ],
+        "limits": [
+          "Aucune connexion à E-CNAM : le logiciel prépare les bordereaux, le dépôt reste manuel.",
+          "Le logiciel ne pose aucun diagnostic. La liste de médicaments est à importer et à valider par le médecin.",
+          "La facture électronique (TEIF) fonctionne en simulation : aucun envoi réel à TTN pour l'instant.",
+          "Le traitement de données de santé demande des formalités auprès de l'INPDP avant la mise en service."
+        ],
+        "shots": {
+          "home": "Accueil du secrétariat : rendez-vous du jour, salle d'attente et honoraires non payés",
+          "agenda": "Agenda hebdomadaire d'un cabinet de trois praticiens",
+          "fees": "Liste des notes d'honoraires avec leur état de paiement"
+        },
+        "metaTitle": "Logiciel de cabinet médical en Tunisie (CNAM)",
+        "metaDescription": "Logiciel de gestion de cabinet médical en Tunisie : agenda, dossier patient, ordonnances, honoraires et bordereaux CNAM, en français et en arabe.",
+        "audience": "Médecins généralistes et spécialistes, dentistes, cabinets de groupe",
+        "country": "Tunisie",
+        "languages": "Français et arabe",
+        "platform": "Navigateur web, sur Odoo 18, 19 ou 20",
+        "faq": [
+          {
+            "q": "Quel logiciel choisir pour un cabinet médical en Tunisie ?",
+            "a": "Vérifiez trois points : la gestion de la CNAM, la séparation entre secrétariat et dossier médical, et la langue. Cabinet Médical prépare les bordereaux CNAM, cache le contenu médical au secrétariat et s'utilise en français ou en arabe."
+          },
+          {
+            "q": "Le logiciel est-il connecté à la CNAM ?",
+            "a": "Non. Il calcule la part du patient et celle de la CNAM, prépare les bordereaux, suit les délais et rapproche les décomptes. Le dépôt auprès de la CNAM reste manuel."
+          },
+          {
+            "q": "La secrétaire peut-elle voir les dossiers médicaux ?",
+            "a": "Non. Elle voit l'identité des patients, l'agenda et la caisse. Les consultations et les ordonnances sont réservées aux soignants autorisés, et chaque accès est enregistré."
+          },
+          {
+            "q": "Quelles spécialités sont prises en charge ?",
+            "a": "La médecine générale, la pédiatrie, la gynécologie-obstétrique, la cardiologie et le dentaire ont leurs écrans. Pour les autres spécialités, le cabinet crée ses propres formulaires sans développeur."
+          }
+        ]
+      },
+      "salle-de-sport": {
+        "name": "Ma Salle",
+        "category": "Logiciel de salle de sport · Tunisie",
+        "headline": "Ma Salle, logiciel de gestion pour salles de sport en Tunisie",
+        "summary": "Abonnements, contrôle d'accès, cours collectifs, coachs et caisse.",
+        "description": "Ma Salle est un logiciel de gestion pour les salles de sport et clubs de fitness en Tunisie. L'accueil inscrit, vend et encaisse sur un seul écran, l'adhérent réserve ses cours depuis son téléphone, et le gérant suit la rétention et les impayés.",
+        "groups": [
+          {
+            "title": "Adhérents et abonnements",
+            "points": [
+              "Formules, carnets de séances, gel et échéanciers de paiement",
+              "Familles, entreprises et mineurs avec représentant légal",
+              "Contrat signé sur tablette",
+              "Suivi des impayés et relances avec consentement"
+            ]
+          },
+          {
+            "title": "Accès et cours",
+            "points": [
+              "Entrée par badge ou QR code, y compris pendant une coupure d'internet",
+              "Planning, réservations et liste d'attente",
+              "Coachs : séances privées et commissions",
+              "Espace adhérent sur téléphone, en français et en arabe"
+            ]
+          },
+          {
+            "title": "Pilotage",
+            "points": [
+              "Tableau de bord : actifs, renouvellements, rétention, encaissements",
+              "Export Excel et PDF",
+              "Boutique, stock et caisse",
+              "Machines, entretien, casiers et cautions"
+            ]
+          }
+        ],
+        "limits": [
+          "Le contrôle d'accès n'a été testé qu'en simulation. La compatibilité avec votre tourniquet ou votre lecteur doit être vérifiée avant l'achat.",
+          "Pas de paiement en ligne des abonnements.",
+          "La facture électronique (TEIF) fonctionne en simulation : aucun envoi réel à TTN pour l'instant.",
+          "La TVA des abonnements est à valider par votre comptable. La biométrie est désactivée par défaut."
+        ],
+        "shots": {
+          "dashboard": "Tableau de bord d'une salle de sport : adhérents actifs, rétention, encaissements et impayés",
+          "planning": "Planning hebdomadaire des cours collectifs par activité et par coach"
+        },
+        "metaTitle": "Logiciel de gestion de salle de sport en Tunisie",
+        "metaDescription": "Logiciel pour salle de sport et fitness en Tunisie : abonnements, badges et QR code, cours collectifs, coachs, caisse et impayés. Demandez une démo.",
+        "audience": "Salles de sport, clubs de fitness, studios de cours collectifs, avec une ou plusieurs salles",
+        "country": "Tunisie",
+        "languages": "Français ; espace adhérent en français et en arabe",
+        "platform": "Navigateur web, sur Odoo 18, 19 ou 20",
+        "faq": [
+          {
+            "q": "Quel logiciel pour gérer une salle de sport en Tunisie ?",
+            "a": "Un bon logiciel réunit les abonnements, le contrôle d'accès, les cours et la caisse. Ma Salle le fait en dinars tunisiens, avec les paiements par chèque et en plusieurs fois."
+          },
+          {
+            "q": "Est-ce compatible avec mon tourniquet ?",
+            "a": "Le logiciel prévoit les lecteurs de badge et de QR code, les appareils ZKTeco et les cartes relais. Ces liaisons ont été testées en simulation seulement : nous vérifions votre modèle avec vous avant toute commande."
+          },
+          {
+            "q": "Les adhérents peuvent-ils réserver en ligne ?",
+            "a": "Oui. Depuis leur téléphone, ils voient leur abonnement et leurs reçus, affichent leur QR code et réservent leurs cours. Si le cours est complet, ils rejoignent la liste d'attente."
+          },
+          {
+            "q": "Peut-on reprendre les adhérents d'un ancien fichier ?",
+            "a": "Oui. Un modèle Excel est fourni : vous le remplissez, le logiciel vérifie les lignes, puis les importe."
+          }
+        ]
+      }
+    },
+    "facts": "En bref",
+    "factLabels": {
+      "audience": "Pour qui",
+      "country": "Pays",
+      "languages": "Langues de l'interface",
+      "platform": "Fonctionne sur",
+      "price": "Prix"
+    },
+    "priceValue": "Sur devis, après une démo",
+    "faqTitle": "Questions sur {name}",
+    "related": "Nos autres logiciels",
+    "guide": "Le guide"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "q": "Quels logiciels proposez-vous ?",
+        "a": "Six logiciels prêts à l'emploi : caisse, quincaillerie, cabinet médical, salle de sport, paie en Tunisie et paie en France."
+      },
+      {
+        "q": "Pouvez-vous développer un logiciel sur mesure ?",
+        "a": "Oui. Nous créons des applications métier, des plateformes web et des modules Odoo, ou nous adaptons un de nos logiciels à votre activité."
+      },
+      {
+        "q": "Travaillez-vous avec des clients hors de Tunisie ?",
+        "a": "Oui. Nous travaillons avec des clients en Tunisie, en Europe, dans le Golfe et ailleurs, entièrement à distance, en français, anglais et arabe."
+      },
+      {
+        "q": "Combien de temps faut-il pour un site ou un MVP ?",
+        "a": "Un site vitrine prend généralement 2 à 4 semaines. Un MVP prend en général 6 à 10 semaines selon le périmètre. Nous donnons un calendrier précis après un court cadrage."
+      },
+      {
+        "q": "Mon site sera-t-il bien référencé sur Google ?",
+        "a": "Nous intégrons le SEO technique dès le départ : pages rapides, structure propre, données structurées et configuration multilingue. Le classement dépend aussi du contenu et de la concurrence, et nous pouvons vous conseiller sur les deux."
+      },
+      {
+        "q": "Pouvez-vous travailler avec mon équipe ou produit existant ?",
+        "a": "Bien sûr. Nous proposons du conseil, des audits et des développeurs freelance qui s'intègrent à votre organisation."
+      },
+      {
+        "q": "Comment commencer ?",
+        "a": "Réservez une consultation gratuite de 30 minutes ou envoyez-nous un message. Nous répondons sous un jour ouvré."
+      }
+    ],
+    "intro": "Les réponses aux questions que l'on se pose avant de lancer un projet."
+  },
+  "cta": {
+    "title": "Un projet en tête ?",
+    "text": "Parlez-nous-en. La première consultation est gratuite et sans engagement.",
+    "book": "Demander un devis gratuit",
+    "contact": "Envoyer un message"
+  },
+  "about": {
+    "title": "Une petite équipe senior qui livre",
+    "subtitle": "Emberhive Studio aide les entreprises à transformer leurs idées en produits que les clients utilisent vraiment.",
+    "body": [
+      "Nous sommes un studio web et produit basé en Tunisie, qui travaille avec des fondateurs, des PME et des équipes du monde entier.",
+      "Nous combinons ingénierie, design et réflexion go-to-market, pour que ce que nous construisons soit bien fait, mais aussi trouvé, compris et acheté.",
+      "Nous gardons une équipe petite et senior : vous parlez directement aux personnes qui construisent votre produit."
+    ],
+    "valuesTitle": "Nos valeurs",
+    "values": [
+      {
+        "title": "Clarté",
+        "text": "Un langage simple, un périmètre clair et des délais honnêtes."
+      },
+      {
+        "title": "Qualité",
+        "text": "Un code rapide, accessible et maintenable en TypeScript moderne."
+      },
+      {
+        "title": "Résultats",
+        "text": "Nous mesurons le succès par vos clients et votre croissance, pas par les heures."
+      }
+    ]
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Notes pratiques pour construire et lancer des produits digitaux.",
+    "read": "Lire l'article",
+    "empty": "Aucun article pour le moment.",
+    "back": "Tous les articles"
+  },
+  "contact": {
+    "title": "Parlons de votre projet",
+    "subtitle": "Envoyez-nous un message ou réservez une consultation gratuite. Réponse sous un jour ouvré.",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "company": "Entreprise (facultatif)",
+    "service": "Je suis intéressé par",
+    "message": "Parlez-nous de votre projet",
+    "send": "Envoyer le message",
+    "sending": "Envoi…",
+    "success": "Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.",
+    "error": "Une erreur est survenue. Réessayez ou écrivez-nous directement par e-mail.",
+    "invalid": "Veuillez vérifier les champs signalés.",
+    "bookTitle": "Vous préférez un appel ?",
+    "bookText": "Choisissez un créneau pour une consultation gratuite de 30 minutes.",
+    "book": "Réserver un créneau",
+    "other": "Autre",
+    "custom": "Logiciel sur mesure"
+  },
+  "footer": {
+    "tagline": "Studio web et produit. Tunisie et international.",
+    "rights": "Tous droits réservés.",
+    "contact": "Contact",
+    "location": "Tunisie · Partout dans le monde",
+    "company": "Studio"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "La page que vous cherchez n'existe pas.",
+    "home": "Retour à l'accueil"
+  },
+  "topbar": {
+    "whatsapp": "WhatsApp",
+    "whatsappLabel": "Discuter sur WhatsApp"
+  },
+  "promises": {
+    "items": [
+      {
+        "title": "Devis gratuit sous 24 h",
+        "text": "Sans engagement"
+      },
+      {
+        "title": "FR · EN · AR",
+        "text": "Projets en 3 langues"
+      },
+      {
+        "title": "Tunisie et international",
+        "text": "Livraison 100 % à distance"
+      },
+      {
+        "title": "Équipe senior",
+        "text": "Vous parlez à ceux qui construisent"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Une stack moderne, pensée pour le SEO et la croissance",
+    "items": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "Odoo",
+      "Java",
+      "PostgreSQL"
+    ]
+  },
+  "showcase": {
+    "title": "Ouvrez nos logiciels",
+    "subtitle": "Des logiciels prêts à l'emploi que nous développons et vendons.",
+    "viewAll": "Voir tous les produits",
+    "viewCase": "Voir le produit"
+  },
+  "band": {
+    "title": "Votre besoin n'est pas dans la liste ?",
+    "text": "Nous adaptons un logiciel existant ou nous développons le vôtre.",
+    "cta": "Construire ma solution"
+  },
+  "custom": {
+    "title": "Un logiciel construit autour de votre métier",
+    "subtitle": "Développement sur mesure en Tunisie et à distance : applications métier, plateformes web et modules Odoo.",
+    "intro": "Le développement sur mesure consiste à créer un logiciel adapté à votre façon de travailler, quand les outils du marché obligent à la contourner. Nous partons de votre besoin, pas d'un catalogue.",
+    "builder": {
+      "title": "Décrivez votre solution en 4 étapes",
+      "intro": "Vos réponses remplissent le formulaire de contact. Vous relisez tout avant l'envoi.",
+      "sector": "1. Votre activité",
+      "needs": "2. Ce que le logiciel doit faire",
+      "start": "3. Votre point de départ",
+      "when": "4. Votre délai",
+      "needsHint": "Plusieurs choix possibles",
+      "sectors": {
+        "retail": "Commerce",
+        "hardware": "Quincaillerie et matériaux",
+        "health": "Santé",
+        "sport": "Sport et loisirs",
+        "hr": "Paie et RH",
+        "services": "Services",
+        "industry": "Industrie et logistique",
+        "other": "Autre activité"
+      },
+      "needsList": {
+        "sales": "Vendre et encaisser",
+        "stock": "Gérer un stock",
+        "booking": "Prendre des rendez-vous",
+        "customers": "Suivre des clients",
+        "billing": "Facturer",
+        "portal": "Donner un accès aux clients",
+        "mobile": "Travailler sur téléphone",
+        "reports": "Suivre des chiffres",
+        "connect": "Relier des outils existants"
+      },
+      "starts": {
+        "idea": "Une idée",
+        "excel": "Excel ou papier",
+        "tool": "Un logiciel à remplacer",
+        "extend": "Un logiciel à compléter"
+      },
+      "whens": {
+        "soon": "Dès que possible",
+        "quarter": "Dans les 3 mois",
+        "later": "Plus tard",
+        "unsure": "Je ne sais pas"
+      },
+      "match": "{name} couvre déjà une partie de ce besoin et peut être adapté.",
+      "matchLink": "Voir {name}",
+      "summary": "Votre demande",
+      "empty": "Choisissez au moins votre activité pour voir le résumé.",
+      "cta": "Demander un devis gratuit",
+      "msg": {
+        "sector": "Activité",
+        "needs": "Besoins",
+        "start": "Point de départ",
+        "when": "Délai",
+        "more": "Détails :"
+      }
+    },
+    "buildTitle": "Ce que nous pouvons construire",
+    "build": [
+      {
+        "title": "Applications métier",
+        "text": "Ventes, stock, dossiers, plannings, caisse : un outil qui suit vos règles et vos documents."
+      },
+      {
+        "title": "Plateformes et portails web",
+        "text": "Espace client, réservation, place de marché ou tableau de bord, utilisables sur téléphone."
+      },
+      {
+        "title": "Modules Odoo",
+        "text": "Nouvelles fonctions, règles tunisiennes ou françaises, reprise de vos données dans Odoo."
+      },
+      {
+        "title": "Automatisation et connexions",
+        "text": "Import Excel, échanges entre logiciels, collecte de données publiques, documents PDF."
+      }
+    ],
+    "compareTitle": "Adapter ou partir de zéro ?",
+    "compareIntro": "Partir d'un logiciel existant est souvent plus rapide. Voici comment choisir.",
+    "compareHead": [
+      "",
+      "Adapter un de nos logiciels",
+      "Créer un logiciel neuf"
+    ],
+    "compare": [
+      [
+        "Convient si",
+        "votre métier ressemble à un de nos produits",
+        "votre activité ou votre idée est particulière"
+      ],
+      [
+        "Délai",
+        "plus court, la base existe déjà",
+        "plus long, avec une première version limitée à l'essentiel"
+      ],
+      [
+        "Budget",
+        "plus bas au départ",
+        "plus élevé, réparti par étapes"
+      ],
+      [
+        "Liberté",
+        "dans le cadre du logiciel de départ",
+        "complète"
+      ]
+    ],
+    "stepsTitle": "Comment se passe un projet",
+    "steps": [
+      {
+        "title": "Comprendre",
+        "text": "Un échange gratuit sur votre activité, vos documents et ce qui vous fait perdre du temps."
+      },
+      {
+        "title": "Cadrer",
+        "text": "Un périmètre écrit, un calendrier et un prix, avant d'écrire la moindre ligne de code."
+      },
+      {
+        "title": "Construire",
+        "text": "Une démo chaque semaine. Vous essayez, nous corrigeons."
+      },
+      {
+        "title": "Mettre en service",
+        "text": "Reprise de vos données, formation de l'équipe et suivi après le lancement."
+      }
+    ],
+    "faqTitle": "Questions sur le sur-mesure",
+    "faq": [
+      {
+        "q": "Combien coûte un logiciel sur mesure en Tunisie ?",
+        "a": "Le prix dépend du nombre d'écrans, d'utilisateurs et de connexions avec d'autres outils. Nous donnons un devis gratuit après un premier échange, découpé par étapes pour que vous puissiez commencer petit."
+      },
+      {
+        "q": "Combien de temps faut-il ?",
+        "a": "Une première version prend en général 6 à 10 semaines. Adapter un logiciel existant va plus vite."
+      },
+      {
+        "q": "Vaut-il mieux un logiciel sur mesure ou prêt à l'emploi ?",
+        "a": "Prenez un logiciel prêt à l'emploi s'il couvre l'essentiel de votre besoin. Choisissez le sur-mesure si vous devez changer votre façon de travailler pour vous adapter à l'outil."
+      },
+      {
+        "q": "Pouvez-vous reprendre mes fichiers Excel ?",
+        "a": "Oui. Nous importons vos données et vérifions les doublons avec vous avant la mise en service."
+      },
+      {
+        "q": "Travaillez-vous avec des clients hors de Tunisie ?",
+        "a": "Oui, entièrement à distance, en français, en anglais ou en arabe."
+      }
+    ]
+  },
+  "pageFaq": {
+    "products": {
+      "title": "Quel logiciel choisir ?",
+      "items": [
+        {
+          "q": "Quel logiciel de gestion choisir pour mon commerce en Tunisie ?",
+          "a": "Caissa convient aux boutiques et supérettes, avec la caisse et le crédit client. Ma Quincaillerie est faite pour les quincailleries, avec la vente au mètre, plusieurs magasins et les comptes de chantier."
+        },
+        {
+          "q": "Proposez-vous un logiciel de paie pour la Tunisie et pour la France ?",
+          "a": "Oui, deux logiciels distincts. PaieTN gère la CNSS, l'IRPP et la CSS pour la Tunisie. Paieo gère la paie du secteur privé français."
+        },
+        {
+          "q": "Vos logiciels fonctionnent-ils avec Odoo ?",
+          "a": "Oui. Nos six logiciels fonctionnent sur Odoo."
+        },
+        {
+          "q": "Combien coûtent vos logiciels ?",
+          "a": "Le prix est donné sur devis, après une démo, selon votre activité et le nombre d'utilisateurs."
+        }
+      ]
+    },
+    "services": {
+      "title": "Questions sur nos services",
+      "items": [
+        {
+          "q": "Quels services propose Emberhive Studio ?",
+          "a": "La création de sites et d'applications web, le développement de produits digitaux, l'aide au lancement, le conseil et la mise à disposition de développeurs freelance."
+        },
+        {
+          "q": "Par quel service commencer ?",
+          "a": "Si votre idée est encore floue, commencez par un échange de conseil gratuit de 30 minutes. Si votre besoin est clair, demandez directement un devis."
+        },
+        {
+          "q": "Travaillez-vous avec des petites entreprises ?",
+          "a": "Oui. Nous travaillons avec des indépendants, des PME et des équipes plus grandes, et nous découpons le projet en étapes."
+        }
+      ]
+    },
+    "about": {
+      "title": "Questions sur le studio",
+      "items": [
+        {
+          "q": "Qu'est-ce qu'Emberhive Studio ?",
+          "a": "Emberhive Studio est un studio web et logiciel basé en Tunisie. Il crée des sites, des applications sur mesure et ses propres logiciels de gestion, pour des clients en Tunisie et à l'étranger."
+        },
+        {
+          "q": "Où se trouve Emberhive Studio ?",
+          "a": "Le studio est basé en Tunisie et travaille à distance avec des clients du monde entier."
+        },
+        {
+          "q": "Dans quelles langues travaillez-vous ?",
+          "a": "En français, en anglais et en arabe."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Avant de nous écrire",
+      "items": [
+        {
+          "q": "Le devis est-il gratuit ?",
+          "a": "Oui. Le devis et la première consultation de 30 minutes sont gratuits et sans engagement."
+        },
+        {
+          "q": "Quand recevrai-je une réponse ?",
+          "a": "Sous un jour ouvré."
+        },
+        {
+          "q": "Comment demander une démo d'un logiciel ?",
+          "a": "Choisissez le logiciel dans le formulaire et décrivez votre activité. Nous vous proposons ensuite un créneau."
+        }
+      ]
+    }
+  },
+  "hive": {
+    "label": "Les logiciels d'Emberhive, un par alvéole",
+    "yours": "Votre projet"
+  }
+}
