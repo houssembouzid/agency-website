@@ -109,7 +109,7 @@ export default async function HomePage({ params }: Props) {
               panel: (
                 <>
                   <div className="relative aspect-[16/10] overflow-hidden rounded-md border border-line bg-surface-2 shadow-[0_30px_70px_-36px_rgb(6_36_90/0.45)] max-sm:aspect-auto max-sm:h-72">
-                    <div className={products[slug].cover ? "h-full" : "mx-auto h-full max-w-lg"}>
+                    <div className="h-full">
                       <ProductVisual slug={slug} sizes="(min-width: 1024px) 940px, 100vw" />
                     </div>
                   </div>

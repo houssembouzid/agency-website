@@ -28,7 +28,7 @@ export type ProductSlug = (typeof productSlugs)[number];
 
 export const products: Record<
   ProductSlug,
-  { name: string; tags: string[]; /** Clearest screenshot, used on cards. */ cover?: string; shots: { id: string; width: number; height: number }[] }
+  { name: string; tags: string[]; /** Main screen: cards, share image, and first on the product page. */ cover: string; shots: { id: string; width: number; height: number }[] }
 > = {
   caissa: {
     name: "Caissa",
@@ -36,28 +36,36 @@ export const products: Record<
     tags: ["Odoo", "POS", "TND"],
     shots: [
       { id: "sale", width: 1366, height: 850 },
+      { id: "payment", width: 1366, height: 850 },
       { id: "credit-limit", width: 1366, height: 850 },
       { id: "customers", width: 1366, height: 850 },
-      { id: "receipt", width: 640, height: 1019 },
+      { id: "receipt", width: 640, height: 832 },
     ],
   },
   quincaillerie: {
     name: "Ma Quincaillerie",
-    cover: "articles",
+    cover: "dashboard",
     tags: ["Odoo", "POS", "TND"],
     shots: [
-      { id: "articles", width: 1280, height: 796 },
-      { id: "sales", width: 1280, height: 796 },
+      { id: "dashboard", width: 1366, height: 768 },
+      { id: "articles", width: 1366, height: 768 },
+      { id: "stock", width: 1366, height: 850 },
+      { id: "sales", width: 1366, height: 850 },
+      { id: "cheques", width: 1366, height: 768 },
+      { id: "phone", width: 390, height: 844 },
     ],
   },
   "cabinet-medical": {
     name: "Cabinet Médical",
-    cover: "agenda",
+    cover: "home",
     tags: ["Odoo", "CNAM", "FR / AR"],
     shots: [
-      { id: "home", width: 1280, height: 590 },
-      { id: "agenda", width: 1280, height: 796 },
-      { id: "fees", width: 1280, height: 796 },
+      { id: "home", width: 1366, height: 850 },
+      { id: "agenda", width: 1366, height: 850 },
+      { id: "record", width: 1366, height: 850 },
+      { id: "prescriptions", width: 1366, height: 850 },
+      { id: "fees", width: 1366, height: 850 },
+      { id: "activity", width: 1366, height: 850 },
     ],
   },
   "salle-de-sport": {
@@ -65,19 +73,36 @@ export const products: Record<
     cover: "dashboard",
     tags: ["Odoo", "QR code", "TND"],
     shots: [
-      { id: "dashboard", width: 1280, height: 796 },
-      { id: "planning", width: 1280, height: 796 },
+      { id: "dashboard", width: 1366, height: 850 },
+      { id: "planning", width: 1366, height: 850 },
+      { id: "arrears", width: 1366, height: 850 },
+      { id: "reminders", width: 1366, height: 850 },
+      { id: "member-pass", width: 780, height: 1688 },
     ],
   },
-  paieo: { name: "Paieo", tags: ["Odoo", "Urssaf", "SEPA"], shots: [] },
+  paieo: {
+    name: "Paieo",
+    cover: "payslip",
+    tags: ["Odoo", "Urssaf", "SEPA"],
+    shots: [
+      { id: "payslip", width: 1366, height: 850 },
+      { id: "run", width: 1366, height: 850 },
+      { id: "payslips", width: 1366, height: 850 },
+      { id: "rates", width: 1366, height: 850 },
+      { id: "exports", width: 1366, height: 850 },
+    ],
+  },
   paietn: {
     name: "PaieTN",
-    cover: "payslip",
+    cover: "overview",
     tags: ["Odoo", "CNSS", "TEIF"],
     shots: [
+      { id: "overview", width: 1366, height: 850 },
+      { id: "payslip", width: 1366, height: 850 },
+      { id: "run", width: 1366, height: 850 },
+      { id: "declarations", width: 1366, height: 850 },
+      { id: "rates", width: 1366, height: 850 },
       { id: "payslip-pdf", width: 910, height: 765 },
-      { id: "payslip", width: 1262, height: 535 },
-      { id: "rates", width: 1262, height: 565 },
     ],
   },
 };
@@ -86,7 +111,7 @@ export const products: Record<
 export const CUSTOM_REQUEST = "custom-development";
 
 /** Date of the last real change to page copy. Update it when the content changes: it feeds the sitemap. */
-export const CONTENT_UPDATED = "2026-12-30";
+export const CONTENT_UPDATED = "2027-01-01";
 
 export const staticPaths = [
   "",

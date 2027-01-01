@@ -226,20 +226,11 @@
     "subtitle": "Des logiciels de gestion prêts à l'emploi pour les commerces, les cabinets, les salles de sport et les services RH.",
     "features": "Ce qu'il fait",
     "limits": "À savoir avant d'acheter",
-    "screenshots": "Aperçu",
-    "screenshotsNote": "Captures réalisées avec des données de démonstration.",
+    "screenshots": "L'interface",
+    "screenshotsNote": "Écrans réels, avec des données de démonstration. Ouvrez une image pour la voir en grand.",
     "demo": "Demander une démo",
     "demoText": "Voyez {name} fonctionner sur votre cas. Prix sur demande.",
     "back": "Tous les produits",
-    "mock": {
-      "title": "Bulletin de paie",
-      "gross": "Salaire brut",
-      "contributions": "Cotisations salariales",
-      "social": "Montant net social",
-      "tax": "Prélèvement à la source",
-      "net": "Net payé",
-      "note": "Illustration avec des montants d'exemple."
-    },
     "items": {
       "caissa": {
         "name": "Caissa",
@@ -277,7 +268,8 @@
           "Les montants proposés par défaut sont à valider par votre comptable."
         ],
         "shots": {
-          "sale": "Vente en cours dans la caisse : panier, total en dinars et articles",
+          "sale": "Vente en cours dans la caisse : articles, panier et total en dinars",
+          "payment": "Encaissement : espèces, carte ou crédit client",
           "credit-limit": "Écran de paiement signalant un plafond de crédit client dépassé",
           "customers": "Liste des clients avec leur solde de crédit et les clients bloqués",
           "receipt": "Ticket de caisse avec droit de timbre et TVA détaillée"
@@ -343,7 +335,13 @@
           "Non couverts : secteur public, caisses du BTP, MSA, intermittents, VRP, journalistes et mandataires sociaux.",
           "Les taux sont à valider par un gestionnaire de paie ou un expert-comptable."
         ],
-        "shots": {},
+        "shots": {
+          "payslip": "Bulletin de paie français : cotisations, montant net social, impôt et net à payer",
+          "run": "Paie du mois, avec les points à vérifier pour chaque salarié",
+          "payslips": "Liste des bulletins avec le brut, le net à payer et le coût employeur",
+          "rates": "Taux de cotisations 2027, datés et modifiables",
+          "exports": "Exports : livre de paie, état des charges et virements SEPA"
+        },
         "metaTitle": "Logiciel de paie française pour Odoo",
         "metaDescription": "Paieo gère la paie du secteur privé français dans Odoo : bulletins 2027, montant net social, Urssaf, Agirc-Arrco, prélèvement à la source.",
         "headline": "Paieo, logiciel de paie française pour Odoo",
@@ -417,8 +415,11 @@
           "Les barèmes sont à vérifier avec votre expert-comptable."
         ],
         "shots": {
-          "payslip": "Saisie d'un bulletin de paie tunisien avec heures supplémentaires et avance",
-          "rates": "Barème IRPP de la loi de finances 2027",
+          "overview": "Vue d'ensemble de la paie : net à payer, coût employeur, CNSS et impôts du mois",
+          "payslip": "Fiche d'un bulletin de paie tunisien : brut, déductions, net et coût employeur",
+          "run": "Paie du mois : tous les bulletins réunis dans un lot",
+          "declarations": "Choix des déclarations : CNSS, déclaration mensuelle, livre de paie, annexe I",
+          "rates": "Barème IRPP de la loi de finances 2027, à valider avant usage",
           "payslip-pdf": "Bulletin de paie tunisien au format PDF avec CNSS, IRPP et CSS"
         },
         "metaTitle": "Logiciel de paie en Tunisie : CNSS, IRPP, RH",
@@ -488,8 +489,12 @@
           "Les taux et montants légaux sont à valider par votre comptable."
         ],
         "shots": {
+          "dashboard": "Tableau de bord du gérant : ventes, marge, stock et crédits en retard",
           "articles": "Catalogue d'articles de quincaillerie avec prix en dinars et stock disponible",
-          "sales": "Historique des ventes au comptoir de deux magasins"
+          "stock": "État du stock : articles en rupture, par famille et par magasin",
+          "sales": "Historique des ventes au comptoir de deux magasins",
+          "cheques": "Suivi des chèques et traites : en portefeuille, encaissés ou impayés",
+          "phone": "Le tableau de bord sur téléphone"
         },
         "metaTitle": "Logiciel de quincaillerie en Tunisie : caisse et stock",
         "metaDescription": "Logiciel de gestion pour quincaillerie en Tunisie : vente au comptoir, stock multi-magasins, crédit client, chèques et traites, achats. Demandez une démo.",
@@ -568,7 +573,10 @@
         "shots": {
           "home": "Accueil du secrétariat : rendez-vous du jour, salle d'attente et honoraires non payés",
           "agenda": "Agenda hebdomadaire d'un cabinet de trois praticiens",
-          "fees": "Liste des notes d'honoraires avec leur état de paiement"
+          "record": "Dossier médical avec les allergies signalées en haut de page",
+          "prescriptions": "Liste des ordonnances signées par le médecin",
+          "fees": "Liste des notes d'honoraires avec leur état de paiement",
+          "activity": "Activité mensuelle par praticien"
         },
         "metaTitle": "Logiciel de cabinet médical en Tunisie (CNAM)",
         "metaDescription": "Logiciel de gestion de cabinet médical en Tunisie : agenda, dossier patient, ordonnances, honoraires et bordereaux CNAM, en français et en arabe.",
@@ -638,7 +646,10 @@
         ],
         "shots": {
           "dashboard": "Tableau de bord d'une salle de sport : adhérents actifs, rétention, encaissements et impayés",
-          "planning": "Planning hebdomadaire des cours collectifs par activité et par coach"
+          "planning": "Planning hebdomadaire des cours collectifs par activité et par coach",
+          "arrears": "Liste des échéances impayées par adhérent",
+          "reminders": "Relances automatiques : absence, fin d'abonnement, échéance non payée",
+          "member-pass": "Espace adhérent sur téléphone, avec le code d'entrée qui change toutes les 30 secondes"
         },
         "metaTitle": "Logiciel de gestion de salle de sport en Tunisie",
         "metaDescription": "Logiciel pour salle de sport et fitness en Tunisie : abonnements, badges et QR code, cours collectifs, coachs, caisse et impayés. Demandez une démo.",

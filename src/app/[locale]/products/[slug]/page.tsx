@@ -7,7 +7,6 @@ import { CustomBand } from "@/components/CustomBand";
 import { FAQ } from "@/components/FAQ";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHeader } from "@/components/PageHeader";
-import { ProductVisual } from "@/components/ProductVisual";
 import { Wireframe } from "@/components/Wireframe";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -33,10 +32,29 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: `/products/${slug}`,
     title: t(`${slug}.metaTitle`),
     description: t(`${slug}.metaDescription`),
-    ...(products[slug].shots.length > 0 && {
-      image: { path: `/products/${slug}/og.jpg`, alt: t(`${slug}.headline`) },
-    }),
+    image: { path: `/products/${slug}/og.jpg`, alt: t(`${slug}.headline`) },
   });
+}
+
+/** A product screen that opens full size. Phone screens and receipts sit narrow on a tinted panel. */
+function Shot(p: { slug: string; id: string; width: number; height: number; caption: string; sizes: string }) {
+  const src = `/products/${p.slug}/${p.id}.webp`;
+  const tall = p.height > p.width;
+  return (
+    <figure className="mt-8 break-inside-avoid">
+      <a href={src} target="_blank" className={`block ${tall ? "rounded-md bg-mist px-6 py-8" : ""}`}>
+        <Image
+          src={src}
+          alt={p.caption}
+          width={p.width}
+          height={p.height}
+          sizes={tall ? "288px" : p.sizes}
+          className={`h-auto rounded border border-line shadow-[0_16px_40px_-24px_rgb(6_36_90/0.35)] ${tall ? "mx-auto w-full max-w-72" : "w-full"}`}
+        />
+      </a>
+      <figcaption className="mt-2 text-sm text-muted">{p.caption}</figcaption>
+    </figure>
+  );
 }
 
 export default async function ProductPage({ params }: Props) {
@@ -73,9 +91,7 @@ export default async function ProductPage({ params }: Props) {
           featureList: groups.flatMap((g) => g.points),
           audience: { "@type": "BusinessAudience", audienceType: t(`items.${slug}.audience`) },
           countriesSupported: slug === "paieo" ? "FR" : "TN",
-          ...(shots.length > 0 && {
-            screenshot: shots.map((x) => `${SITE_URL}/products/${slug}/${x.id}.webp`),
-          }),
+          screenshot: shots.map((x) => `${SITE_URL}/products/${slug}/${x.id}.webp`),
           publisher: ORGANIZATION,
         }}
       />
@@ -144,30 +160,19 @@ export default async function ProductPage({ params }: Props) {
         </div>
 
         <h2 className="heading mt-20 text-3xl md:text-4xl">{t("screenshots")}</h2>
-        {shots.length > 0 ? (
-          <>
-            <p className="mt-2 text-sm text-muted">{t("screenshotsNote")}</p>
-            <div className="mt-8 gap-6 md:columns-2">
-              {shots.map((shot) => (
-                <figure key={shot.id} className="mb-8 break-inside-avoid">
-                  <Image
-                    src={`/products/${slug}/${shot.id}.webp`}
-                    alt={t(`items.${slug}.shots.${shot.id}`)}
-                    width={shot.width}
-                    height={shot.height}
-                    sizes="(min-width: 768px) 560px, 100vw"
-                    className="h-auto w-full rounded border border-line shadow-[0_16px_40px_-24px_rgb(6_36_90/0.35)]"
-                  />
-                  <figcaption className="mt-2 text-sm text-muted">{t(`items.${slug}.shots.${shot.id}`)}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </>
-        ) : (
-          <div className="mt-8 max-w-md overflow-hidden rounded-md">
-            <ProductVisual slug={slug} sizes="448px" />
-          </div>
-        )}
+        <p className="mt-2 text-sm text-muted">{t("screenshotsNote")}</p>
+        <Shot {...shots[0]} slug={slug} caption={t(`items.${slug}.shots.${shots[0].id}`)} sizes="(min-width: 1240px) 1200px, 100vw" />
+        <div className="gap-6 md:columns-2">
+          {shots.slice(1).map((shot) => (
+            <Shot
+              key={shot.id}
+              {...shot}
+              slug={slug}
+              caption={t(`items.${slug}.shots.${shot.id}`)}
+              sizes="(min-width: 768px) 590px, 100vw"
+            />
+          ))}
+        </div>
 
         <div className="mt-20 rounded-md bg-mist p-7 md:p-10">
           <h2 className="heading text-2xl">{t("limits")}</h2>

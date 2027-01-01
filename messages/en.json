@@ -226,20 +226,11 @@
     "subtitle": "Ready-to-use management software for shops, medical practices, gyms and HR teams.",
     "features": "What it does",
     "limits": "Good to know before buying",
-    "screenshots": "Screenshots",
-    "screenshotsNote": "Screenshots taken with demo data. The interface shown is in French.",
+    "screenshots": "The interface",
+    "screenshotsNote": "Real screens in French, with demonstration data. Open an image to see it full size.",
     "demo": "Request a demo",
     "demoText": "See {name} working on your own case. Price on request.",
     "back": "All products",
-    "mock": {
-      "title": "Payslip",
-      "gross": "Gross salary",
-      "contributions": "Employee contributions",
-      "social": "Net social amount",
-      "tax": "Income tax withheld",
-      "net": "Net paid",
-      "note": "Illustration with sample amounts."
-    },
     "items": {
       "caissa": {
         "name": "Caissa",
@@ -277,10 +268,11 @@
           "Have your accountant validate the default amounts."
         ],
         "shots": {
-          "sale": "Sale in progress at the till: basket, total in dinars and items",
-          "credit-limit": "Payment screen warning that a customer credit limit is exceeded",
+          "sale": "A sale in progress at the till: items, cart and total in dinars",
+          "payment": "Taking payment: cash, card or customer credit",
+          "credit-limit": "Payment screen warning that a customer's credit limit is exceeded",
           "customers": "Customer list with credit balances and blocked customers",
-          "receipt": "Till receipt with stamp duty and VAT breakdown"
+          "receipt": "Receipt with stamp duty and itemised VAT"
         },
         "metaTitle": "Point of sale software in Tunisia with customer credit",
         "metaDescription": "Point of sale software for shops in Tunisia: stamp duty, VAT per rate, tax ID and a customer credit book. Request a demo of Caissa.",
@@ -343,7 +335,13 @@
           "Not covered: public sector, construction (BTP) funds, agricultural scheme (MSA), entertainment freelancers, sales representatives, journalists and corporate officers.",
           "Have a payroll manager or accountant validate the rates."
         ],
-        "shots": {},
+        "shots": {
+          "payslip": "French payslip: contributions, montant net social, income tax and net pay",
+          "run": "Monthly payroll, with points to check for each employee",
+          "payslips": "Payslip list with gross, net pay and employer cost",
+          "rates": "2027 contribution rates, dated and editable",
+          "exports": "Exports: payroll book, contributions report and SEPA transfers"
+        },
         "metaTitle": "French payroll software for Odoo",
         "metaDescription": "Paieo runs French private-sector payroll in Odoo: 2027 payslips, net social amount, Urssaf, Agirc-Arrco and income tax withholding.",
         "headline": "Paieo, French payroll software for Odoo",
@@ -417,8 +415,11 @@
           "Check the rate sets with your accountant."
         ],
         "shots": {
-          "payslip": "Tunisian payslip entry with overtime and a salary advance",
-          "rates": "Income tax scale from the 2027 finance law",
+          "overview": "Payroll overview: net pay, employer cost, CNSS and taxes for the month",
+          "payslip": "A Tunisian payslip record: gross, deductions, net and employer cost",
+          "run": "Monthly run: all payslips in one batch",
+          "declarations": "Choosing a declaration: CNSS, monthly return, payroll book, annex I",
+          "rates": "2027 finance law income tax rates, to be validated before use",
           "payslip-pdf": "Tunisian payslip PDF showing CNSS, income tax and CSS"
         },
         "metaTitle": "Payroll software in Tunisia: CNSS, IRPP, HR",
@@ -488,8 +489,12 @@
           "Have your accountant validate legal rates and amounts."
         ],
         "shots": {
-          "articles": "Hardware store catalogue with prices in dinars and available stock",
-          "sales": "Counter sales history for two shops"
+          "dashboard": "Manager dashboard: sales, margin, stock and overdue credit",
+          "articles": "Hardware item catalogue with prices in dinars and available stock",
+          "stock": "Stock status: items out of stock, by family and store",
+          "sales": "Counter sales history for two stores",
+          "cheques": "Cheques and bills of exchange: on hand, cashed or unpaid",
+          "phone": "The dashboard on a phone"
         },
         "metaTitle": "Hardware store software in Tunisia: POS and stock",
         "metaDescription": "Hardware store management software for Tunisia: counter sales, multi-shop stock, customer credit, cheques, purchasing and deliveries. Request a demo.",
@@ -566,9 +571,12 @@
           "Processing health data requires formalities with the INPDP, Tunisia's data protection authority, before go-live."
         ],
         "shots": {
-          "home": "Front desk home screen: today's appointments, waiting room and unpaid fees",
-          "agenda": "Weekly calendar of a practice with three practitioners",
-          "fees": "List of fee notes with their payment status"
+          "home": "Front desk home: today's appointments, waiting room and unpaid fees",
+          "agenda": "Weekly schedule for a practice with three doctors",
+          "record": "Medical record with allergies flagged at the top of the page",
+          "prescriptions": "List of prescriptions signed by the doctor",
+          "fees": "List of fee notes with their payment status",
+          "activity": "Monthly activity by doctor"
         },
         "metaTitle": "Medical practice software in Tunisia (CNAM)",
         "metaDescription": "Medical practice management software for Tunisia: appointments, patient records, prescriptions, fees and CNAM claim slips, in French and Arabic.",
@@ -637,8 +645,11 @@
           "Have your accountant validate VAT on memberships. Biometrics are off by default."
         ],
         "shots": {
-          "dashboard": "Gym dashboard: active members, retention, takings and unpaid balances",
-          "planning": "Weekly group class schedule by activity and coach"
+          "dashboard": "Gym dashboard: active members, retention, payments and arrears",
+          "planning": "Weekly group class schedule by activity and coach",
+          "arrears": "List of unpaid instalments by member",
+          "reminders": "Automatic reminders: absence, end of membership, unpaid instalment",
+          "member-pass": "Member area on a phone, with an entry code that changes every 30 seconds"
         },
         "metaTitle": "Gym management software in Tunisia",
         "metaDescription": "Gym and fitness club software for Tunisia: memberships, badge and QR code access, group classes, coaches, till and unpaid balances. Request a demo.",
